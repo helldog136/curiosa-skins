@@ -2,6 +2,6 @@
 
 ## verre-doux 1.1.5
 
-**Français.** Les blocs de contenu qui ont un titre (par exemple, dans un CV : Compétences, Langues, Liens) ont maintenant une marge à l'intérieur de leur encadré de verre : le texte ne touche plus le bord. Cela vaut aussi pour la FAQ, l'annuaire, la boîte à idées, le planning de la semaine et d'autres pages. Là où un encadré avait déjà une marge (16 pixels), elle passe à 20 pixels à gauche et à droite ; en haut et en bas elle reste à 16 pixels. Sur la page « Planning de la semaine », la grille des sept jours se retrouve dans un encadré : elle est 40 pixels plus étroite en tout à 1280 pixels de large, soit environ 6 pixels de moins par jour. Aucun texte, lien ou bouton n'est ajouté, retiré ou déplacé.
+**Français.** Ajustement des marges dans les encadrés (CV, FAQ, annuaire, planning de la semaine…) : le texte ne touche plus le bord.
 
-**English.** Content blocks that have a title (for example, in a CV: Skills, Languages, Links) now have space inside their glass frame: the text no longer touches the edge. This also applies to the FAQ, the directory, the idea box, the weekly schedule and other pages. Where a frame already had spacing (16 pixels), it becomes 20 pixels on the left and right; top and bottom stay at 16 pixels. On the "Weekly schedule" page, the seven-day grid now sits inside a frame: it is 40 pixels narrower in total at 1280 pixels wide, about 6 pixels less per day. No text, link or button is added, removed or moved.
+**English.** Adjusted the spacing inside frames (CV, FAQ, directory, weekly schedule…): text no longer touches the edge.
