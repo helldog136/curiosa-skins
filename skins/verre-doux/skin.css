@@ -33,6 +33,33 @@
 }
 @media (min-width: 40rem) {
   [data-skin-region="header"] { position: sticky; top: 0.75rem; z-index: 30; }
+  /* Bande de verre au-dessus de l'îlot (1.1.4) : la marge de 0,75 rem entre le haut de la fenêtre et l'en-tête flottant n'avait aucun fond, le contenu qui défilait s'y lisait en entier.
+     La bande est portée par `main` (pas par l'en-tête : il a déjà son propre flou, qui l'érige en racine du fond et rendrait muet un flou imbriqué ; pas de `position: fixed` : réservé à l'en-tête et au menu).
+     Elle est collante en haut de la fenêtre, passe sous l'en-tête (29 < 30) et au-dessus du contenu, et ne prend aucune place (elle occupe le haut vide de `main`, que son rembourrage réservait déjà). */
+  [data-skin-region="main"]::before {
+    content: "";
+    display: block;
+    position: sticky;
+    top: 0;
+    height: 2rem;
+    margin-top: -2rem;
+    z-index: 29;
+    pointer-events: none;
+    background-image: linear-gradient(to bottom, var(--v-bg) 40%, transparent);
+  }
+  /* Avec le flou : le fond est flouté (rien ne se lit) et estompé vers le bas, sans teinte ni bord dur ; sans flou possible, le voile du fond ci-dessus reste. */
+  @supports (backdrop-filter: blur(1px)) {
+    [data-skin-region="main"]::before {
+      background-image: none;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      mask-image: linear-gradient(to bottom, #000 45%, transparent);
+    }
+  }
+  /* Contraste renforcé : voile plein, pas de flou. */
+  @media (prefers-contrast: more) {
+    [data-skin-region="main"]::before { background-image: linear-gradient(to bottom, var(--v-bg) 60%, transparent); backdrop-filter: none; -webkit-backdrop-filter: none; mask-image: none; }
+  }
 }
 [data-skin-part="header-group"] { gap: 0.25rem 0.5rem; }
 [data-skin-part="brand"] { font-weight: var(--sk-weight-semibold); letter-spacing: var(--sk-tracking-tight); color: var(--v-fg); padding-inline: 0.4rem; min-height: var(--sk-target); }
