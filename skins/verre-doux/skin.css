@@ -328,6 +328,8 @@
 [data-skin-part="module-html"] :is(article, section) { border-radius: 1.5rem; box-shadow: var(--sk-shadow-card); border-color: color-mix(in srgb, var(--v-accent) 20%, var(--v-surface)); }
 [data-skin-part="module-html"] :is(div, ul) { border-radius: 1.25rem; }
 [data-skin-part="module-html"] time { border-radius: 0.9rem; }
+/* Un bloc de module qui a un titre h2 (Compétences, Langues, Liens…) sans marge propre : sans marge intérieure, le cadre de verre ci-dessus colle au texte. Spécificité nulle : la marge d'un module l'emporte toujours. */
+:where([data-skin-part="module-html"] section:has(> h2)) { padding: 1rem 1.25rem; }
 
 /* ───── Recherche dans le site : pièces `search` et `mark` (cœur 0.6.3) ───── */
 /* Le champ est une capsule de verre : un fond doux, un bouton rond en dégradé, un anneau qui s'allume quand on écrit. */
