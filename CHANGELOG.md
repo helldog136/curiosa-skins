@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## globe-trotter 1.1.1
+
+**Français.** Les champs de saisie ont désormais un contour plus net, surtout en mode sombre.
+
+**English.** Input fields now have a clearer outline, especially in dark mode.
+
 ## tissu 1.1.3
 
 **Français.** Les champs de saisie ont un contour plus net en mode clair, et les plus petits textes sont un peu plus grands.
