@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## brutaliste-clair 1.1.4
+
+**Français.** Les petits textes (menu, étiquettes, en-têtes de tableau) sont un peu plus grands, donc plus faciles à lire.
+
+**English.** The small text (menu, labels, table headers) is slightly larger and easier to read.
+
 ## verre-doux 1.1.5
 
 **Français.** Les blocs de contenu qui ont un titre (par exemple, dans un CV : Compétences, Langues, Liens) ont maintenant une marge à l'intérieur de leur encadré de verre : le texte ne touche plus le bord. Cela vaut aussi pour la FAQ, l'annuaire, la boîte à idées, le planning de la semaine et d'autres pages. Là où un encadré avait déjà une marge (16 pixels), elle passe à 20 pixels à gauche et à droite ; en haut et en bas elle reste à 16 pixels. Sur la page « Planning de la semaine », la grille des sept jours se retrouve dans un encadré : elle est 40 pixels plus étroite en tout à 1280 pixels de large, soit environ 6 pixels de moins par jour. Aucun texte, lien ou bouton n'est ajouté, retiré ou déplacé.
