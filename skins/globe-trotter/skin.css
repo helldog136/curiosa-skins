@@ -415,7 +415,7 @@
 [data-skin-part="input"], [data-skin-part="textarea"], [data-skin-part="field"] input, [data-skin-part="field"] textarea, [data-skin-part="field"] select {
   min-height: var(--sk-target);
   padding: 0.55rem 0.8rem;
-  border: 1px solid var(--sk-cz-line, var(--v-line));
+  border: 1px solid color-mix(in srgb, var(--v-fg) 30%, var(--sk-cz-line, var(--v-line)));
   border-bottom: 2px solid var(--v-fg);
   border-radius: 4px 7px 3px 6px / 6px 3px 7px 4px;
   background-color: color-mix(in srgb, var(--v-fg) 6%, var(--sk-cz-paper, var(--v-surface)));
