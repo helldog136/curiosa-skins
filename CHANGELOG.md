@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## brutaliste-clair 1.1.4
+
+**Français.** Les petits textes (menu, étiquettes, en-têtes de tableau) sont un peu plus grands, donc plus faciles à lire.
+
+**English.** The small text (menu, labels, table headers) is slightly larger and easier to read.
+
 ## globe-trotter 1.1.1
 
 **Français.** Les champs de saisie ont désormais un contour plus net, surtout en mode sombre.

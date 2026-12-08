@@ -7,7 +7,7 @@ Catalogue officiel des skins de [Curiosa](https://github.com/helldog136/Curiosa)
 
 | Skin | Version | Modes | Dossier / Folder |
 |---|---|---|---|
-| Brutaliste clair / Light brutalist | 1.1.3 | clair / light | `skins/brutaliste-clair` |
+| Brutaliste clair / Light brutalist | 1.1.4 | clair / light | `skins/brutaliste-clair` |
 | Curiosa / Curiosa | 1.0.2 | clair, sombre / light, dark | `skins/curiosa` |
 | Éditorial papier / Editorial paper | 1.1.3 | clair, sombre / light, dark | `skins/editorial-papier` |
 | Globe-trotter / Globe-trotter | 1.1.1 | clair, sombre / light, dark | `skins/globe-trotter` |
