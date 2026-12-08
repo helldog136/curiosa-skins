@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## verre-doux 1.1.6
+
+**Français.** Les champs de saisie ont désormais un contour plus net, mieux visible sur les encadrés.
+
+**English.** Input fields now have a clearer outline that stands out better inside frames.
+
 ## financier 1.0.1
 
 **Français.** Les champs de saisie (recherche, formulaires) ont désormais un contour plus net, mieux visible sur la page.
