@@ -6,6 +6,36 @@
 
 **English.** The small text (menu, labels, table headers) is slightly larger and easier to read.
 
+## brutaliste-clair 1.1.4
+
+**Français.** Les petits textes (menu, étiquettes, en-têtes de tableau) sont un peu plus grands, donc plus faciles à lire.
+
+**English.** The small text (menu, labels, table headers) is slightly larger and easier to read.
+
+## globe-trotter 1.1.1
+
+**Français.** Les champs de saisie ont désormais un contour plus net, surtout en mode sombre.
+
+**English.** Input fields now have a clearer outline, especially in dark mode.
+
+## tissu 1.1.3
+
+**Français.** Les champs de saisie ont un contour plus net en mode clair, et les plus petits textes sont un peu plus grands.
+
+**English.** Input fields have a clearer outline in light mode, and the smallest text is slightly larger.
+
+## verre-doux 1.1.6
+
+**Français.** Les champs de saisie ont désormais un contour plus net, mieux visible sur les encadrés.
+
+**English.** Input fields now have a clearer outline that stands out better inside frames.
+
+## financier 1.0.1
+
+**Français.** Les champs de saisie (recherche, formulaires) ont désormais un contour plus net, mieux visible sur la page.
+
+**English.** Input fields (search, forms) now have a clearer outline that stands out better on the page.
+
 ## verre-doux 1.1.5
 
 **Français.** Les blocs de contenu qui ont un titre (par exemple, dans un CV : Compétences, Langues, Liens) ont maintenant une marge à l'intérieur de leur encadré de verre : le texte ne touche plus le bord. Cela vaut aussi pour la FAQ, l'annuaire, la boîte à idées, le planning de la semaine et d'autres pages. Là où un encadré avait déjà une marge (16 pixels), elle passe à 20 pixels à gauche et à droite ; en haut et en bas elle reste à 16 pixels. Sur la page « Planning de la semaine », la grille des sept jours se retrouve dans un encadré : elle est 40 pixels plus étroite en tout à 1280 pixels de large, soit environ 6 pixels de moins par jour. Aucun texte, lien ou bouton n'est ajouté, retiré ou déplacé.
