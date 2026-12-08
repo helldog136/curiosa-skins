@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## retro-neon 1.1.4
+
+**Français.** Les petits textes (menu, étiquettes, en-têtes de tableau) sont un peu plus grands, donc plus faciles à lire.
+
+**English.** The small text (menu, labels, table headers) is slightly larger and easier to read.
+
 ## brutaliste-clair 1.1.4
 
 **Français.** Les petits textes (menu, étiquettes, en-têtes de tableau) sont un peu plus grands, donc plus faciles à lire.
