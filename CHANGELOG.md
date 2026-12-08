@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## tissu 1.1.3
+
+**Français.** Les champs de saisie ont un contour plus net en mode clair, et les plus petits textes sont un peu plus grands.
+
+**English.** Input fields have a clearer outline in light mode, and the smallest text is slightly larger.
+
 ## verre-doux 1.1.6
 
 **Français.** Les champs de saisie ont désormais un contour plus net, mieux visible sur les encadrés.
