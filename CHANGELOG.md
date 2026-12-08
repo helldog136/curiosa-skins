@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## editorial-papier 1.1.4
+
+**Français.** Les sections de la page d'accueil sont séparées par un double filet, plus net, comme dans une page imprimée.
+
+**English.** Home page sections are now separated by a clearer double rule, like a printed page.
+
 ## retro-neon 1.1.4
 
 **Français.** Les petits textes (menu, étiquettes, en-têtes de tableau) sont un peu plus grands, donc plus faciles à lire.

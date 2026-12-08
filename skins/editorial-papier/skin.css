@@ -358,7 +358,7 @@
 
 /* ───── Accueil : une colonne, des blocs séparés par des filets ───── */
 [data-skin-part="home-flow"] { display: block; }
-[data-skin-part="home-cell"] { display: block; max-width: none; padding-block: 2rem; border-top: 1px solid var(--v-line); }
+[data-skin-part="home-cell"] { display: block; max-width: none; padding-block: 2rem; border-top: 3px double var(--v-fg); }
 [data-skin-part="home-cell"]:first-child { padding-top: 0; border-top: 0; }
 [data-skin-part="hero"] { text-align: center; padding-block: 1rem 0.5rem; }
 [data-skin-part="hero"] [data-skin-part="heading"] { font-size: clamp(2.75rem, 8.5vw, 4.5rem); }
