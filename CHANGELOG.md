@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## retro-neon 1.2.0
+
+**Français.** Les cartes de carrousel du blog prennent l'allure du skin : fond sombre à grille néon, cadre cyan lumineux, titre pixel magenta et bouton plein.
+
+**English.** The blog carousel cards now take on the skin's look: dark background with a neon grid, glowing cyan frame, magenta pixel title and a solid button.
+
 ## editorial-papier 1.1.4
 
 **Français.** Les sections de la page d'accueil sont séparées par un double filet, plus net, comme dans une page imprimée.
