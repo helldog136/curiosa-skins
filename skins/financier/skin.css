@@ -4,7 +4,7 @@
    En sombre : un crépuscule (encre profonde, brume ambrée à l'horizon) et des cartes de verre aux filets fins.
    Un skin ne change que l'APPARENCE : les mêmes éléments, aux mêmes endroits dans le code, seulement dessinés autrement.
    Tout le décor est peint (masques vectoriels et dégradés), rien ne bouge. Hausse et baisse ne se disent jamais par la couleur seule :
-   bougie creuse = hausse, bougie pleine = baisse. Aucune police embarquée : piles du système.
+   bougie creuse = hausse, bougie pleine = baisse. Piles du système, sauf la Playfair des cartes de carrousel (embarquée, OFL).
    Personnalisation : les couleurs se lisent par var(--sk-cz-nom, repli), le repli étant la valeur livrée ; les ombres gardent les jetons du skin
    (le cœur n'autorise les variables de personnalisation que dans les couleurs, fonds, bordures et contours). */
 
