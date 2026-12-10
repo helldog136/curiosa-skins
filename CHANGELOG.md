@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## verre-doux 1.2.0
+
+**Français.** Les cartes de carrousel du blog prennent l'allure du skin : dégradé doux en fond, feuillet arrondi à ombre légère, titre en couleur d'accent et bouton en dégradé.
+
+**English.** The blog carousel cards now take on the skin's look: soft gradient background, rounded sheet with a light shadow, accent-coloured title and a gradient button.
+
 ## editorial-papier 1.1.4
 
 **Français.** Les sections de la page d'accueil sont séparées par un double filet, plus net, comme dans une page imprimée.
