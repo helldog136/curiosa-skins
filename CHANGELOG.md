@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## retro-neon 1.2.0
+
+**Français.** Les cartes de carrousel du blog prennent l'allure du skin : fond sombre à grille néon, cadre cyan lumineux, titre magenta et bouton plein.
+
+**English.** The blog carousel cards now take on the skin's look: dark background with a neon grid, glowing cyan frame, magenta title and a solid button.
+
 ## verre-doux 1.2.0
 
 **Français.** Les cartes de carrousel du blog prennent l'allure du skin : dégradé doux en fond, feuillet arrondi à ombre légère, titre en couleur d'accent et bouton en dégradé.
