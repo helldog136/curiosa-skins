@@ -2,7 +2,7 @@
    Un skin ne change que l'APPARENCE : les mêmes éléments, aux mêmes endroits dans le code, seulement dessinés autrement.
    Tous les dessins (crêtes, courbes de niveau, fougères, traces, herbes, oiseaux, boussole, bord déchiré) sont des masques
    vectoriels écrits par programme, colorés par les jetons de chaque mode : un seul dessin, deux ambiances.
-   Aucune police embarquée : empattements humanistes du système.
+   Empattements humanistes du système, sauf la Source Serif 4 des cartes de carrousel (embarquée, OFL).
    Personnalisation (1.1.0) : les couleurs du carnet se lisent par var(--sk-cz-x, repli), le repli étant la valeur livrée ; les ombres portées gardent les jetons du skin
    (le cœur n'autorise les variables de personnalisation que dans les couleurs, fonds, bordures et contours). */
 
