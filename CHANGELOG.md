@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## financier 1.1.0
+
+**Français.** Les cartes de carrousel du blog prennent l'allure du skin : feuillet blanc à ombre franche sur fond de couleur, titres en serif embarquée, bande surligneur en bas et bouton surligné.
+
+**English.** The blog carousel cards now take on the skin's look: white sheet with a hard shadow on a coloured background, titles in an embedded serif, a highlighter band at the bottom and a highlighted button.
+
 ## verre-doux 1.2.0
 
 **Français.** Les cartes de carrousel du blog prennent l'allure du skin : dégradé doux en fond, feuillet arrondi à ombre légère, titre en couleur d'accent et bouton en dégradé.

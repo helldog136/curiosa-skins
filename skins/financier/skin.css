@@ -303,3 +303,23 @@
     transition: color var(--sk-duration) var(--sk-ease), background-color var(--sk-duration) var(--sk-ease), border-color var(--sk-duration) var(--sk-ease);
   }
 }
+
+/* ───── Cartes de carrousel du blog (module blog-cards) : image fixe, lue sur des sondes ; feuillet OPAQUE, police Didone embarquée pour que le rendu soit le même partout ───── */
+@font-face { font-family: "Playfair Cartes"; src: url(skin:fonts/playfair-display-700.woff2) format("woff2"); font-weight: 700; font-style: normal; }
+[data-skin-part="blog-cards.card"] {
+  background-color: var(--v-bg);
+  background-image: linear-gradient(180deg, transparent 90%, var(--v-accent2) 90%);
+  color: var(--v-fg);
+  font-family: var(--v-font);
+}
+[data-skin-part="blog-cards.page"] { background-color: var(--v-surface); border: 2px solid var(--v-fg); border-radius: 1rem; box-shadow: 8px 8px 0 var(--v-fg); color: var(--v-fg); }
+[data-skin-part="blog-cards.card-title"] { color: var(--v-fg); font-family: "Playfair Cartes", var(--sk-font-heading); font-weight: 700; }
+[data-skin-part="blog-cards.card-text"] { color: var(--v-fg); font-family: var(--v-font); font-weight: 400; }
+[data-skin-part="blog-cards.card-number"] { color: var(--v-muted); font-family: var(--v-font); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+[data-skin-part="blog-cards.card-rule"] { background-color: var(--v-accent2); border: 0; border-radius: 0; }
+[data-skin-part="blog-cards.card-ornament"] { color: var(--v-fg); background-color: transparent; border: 2px solid var(--v-fg); }
+[data-skin-part="blog-cards.card-corner"] { color: var(--v-fg); border: 2px solid var(--v-fg); background-color: transparent; }
+[data-skin-part="blog-cards.card-cover"] { background-color: var(--v-bg); border: 2px solid var(--v-fg); border-radius: 0.5rem; box-shadow: 6px 6px 0 var(--v-fg); }
+[data-skin-part="blog-cards.card-cta"] { background-color: var(--v-accent2); color: var(--v-accent2-fg); border: 2px solid var(--v-fg); border-radius: 0.5rem; font-family: "Playfair Cartes", var(--sk-font-heading); font-weight: 700; }
+[data-skin-part="blog-cards.card-logo"] { color: var(--v-fg); font-family: "Playfair Cartes", var(--sk-font-heading); font-weight: 700; }
+[data-skin-part="blog-cards.card-quote"] { color: var(--v-fg); font-family: "Playfair Cartes", var(--sk-font-heading); font-weight: 700; border: 0; border-left: 6px solid var(--v-accent2); background-color: transparent; }
