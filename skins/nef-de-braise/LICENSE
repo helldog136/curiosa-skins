@@ -8,4 +8,6 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-Ce skin n'embarque aucune police : il utilise les polices du système.
+Ce skin embarque trois fichiers de police pour les cartes de carrousel du blog (Cinzel, Cormorant Garamond), sous licence SIL OFL 1.1 : voir `LICENSES/`. Le reste du skin utilise les polices du système.
+
+This skin embeds three font files for the blog carousel cards (Cinzel, Cormorant Garamond), under the SIL OFL 1.1: see `LICENSES/`. The rest of the skin uses system fonts.
