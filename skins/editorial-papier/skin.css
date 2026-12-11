@@ -542,3 +542,17 @@
 [data-skin-part="search"][data-variant="list"] { flex-wrap: wrap; }
 [data-skin-part="search"][data-variant="list"] [data-skin-part="input"] { flex: 1 1 12rem; min-width: min(12rem, 100%); }
 [data-skin-part="search"][data-variant="list"] [data-skin-part="button"] { flex: 0 1 auto; max-width: 100%; }
+
+/* ───── Cartes de carrousel du blog (module blog-cards) : image fixe, lue sur des sondes ; papier crème (encre en mode sombre), feuillet OPAQUE à double filet, titres Papier Titre et texte Papier Texte déjà embarqués, aucune image de plus ───── */
+[data-skin-part="blog-cards.card"] { background-color: var(--v-bg); background-image: url(skin:images/grain.png); color: var(--v-fg); font-family: var(--v-font); }
+[data-skin-part="blog-cards.page"] { background-color: var(--v-surface); border: 1px solid var(--v-fg); border-radius: 0; box-shadow: 0 0 0 4px var(--v-surface), 0 0 0 5px var(--v-fg); color: var(--v-fg); }
+[data-skin-part="blog-cards.card-title"] { color: var(--v-fg); font-family: var(--sk-font-heading); font-weight: 700; letter-spacing: -0.01em; }
+[data-skin-part="blog-cards.card-text"] { color: var(--v-fg); font-family: var(--v-font); font-weight: 400; }
+[data-skin-part="blog-cards.card-number"] { color: var(--v-muted); font-family: var(--v-font); font-style: italic; font-weight: 400; letter-spacing: 0.08em; }
+[data-skin-part="blog-cards.card-rule"] { background-color: var(--v-fg); border: 0; border-radius: 0; }
+[data-skin-part="blog-cards.card-ornament"] { color: var(--v-fg); background-color: transparent; background-image: linear-gradient(var(--v-fg), var(--v-fg)), linear-gradient(var(--v-fg), var(--v-fg)); background-size: 100% 1px, 100% 1px; background-position: center calc(50% - 2px), center calc(50% + 2px); background-repeat: no-repeat; border: 0; }
+[data-skin-part="blog-cards.card-corner"] { color: var(--v-fg); border: 1px solid var(--v-fg); background-color: transparent; }
+[data-skin-part="blog-cards.card-cover"] { background-color: var(--v-surface); border: 1px solid var(--v-fg); border-radius: 0; box-shadow: 0 0 0 4px var(--v-surface), 0 0 0 5px var(--v-fg); }
+[data-skin-part="blog-cards.card-cta"] { background-color: var(--v-accent); color: var(--v-accent-fg); border: 0; border-radius: 0; font-family: var(--sk-font-heading); font-weight: 700; }
+[data-skin-part="blog-cards.card-logo"] { color: var(--v-fg); font-family: var(--sk-font-heading); font-weight: 700; }
+[data-skin-part="blog-cards.card-quote"] { color: var(--v-fg); font-family: var(--sk-font-heading); font-style: italic; border: 0; border-left: 4px solid var(--v-accent); background-color: transparent; }
