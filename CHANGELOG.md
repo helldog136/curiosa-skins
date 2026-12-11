@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## steampunk-victorien 1.2.1
+
+**Français.** Texte seul : le journal de la 1.2.0 annonçait des rouages en séparateur sur les cartes de carrousel ; le module ne les dessine pas (seul un court trait sous les titres apparaît). Précision : le fond de damas est sombre en mode sombre et beige en mode clair. Le reste (feuillet de papier vieilli à bord de laiton, titres en serif) est bien rendu. L'habillage ne change pas.
+
+**English.** Text only: the 1.2.0 entry announced cogs as separator on the carousel cards; the module does not draw them (only a short line under the titles appears). Clarification: the damask background is dark in dark mode and beige in light mode. The rest (aged-paper sheet with a brass edge, serif titles) is rendered. The look does not change.
+
 ## feodal 1.3.1
 
 **Français.** Texte seul : le journal de la 1.3.0 annonçait une frise en séparateur sur les cartes de carrousel ; le module ne la dessine pas (seul un court trait sous les titres apparaît). Le reste (fond de pierre, parchemin à bord doré, titres gravés en capitales) est bien rendu. L'habillage ne change pas.
