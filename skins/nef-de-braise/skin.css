@@ -1,7 +1,7 @@
 /* Nef de braise : une nef de cathédrale en pleine nuit.
    Obsidienne, braise, rouge sang, or terni, vitraux brisés. Une seule couleur chaude (la braise), l'or n'est qu'un filet.
    Un skin ne change que l'APPARENCE : les mêmes éléments, aux mêmes endroits dans le code, seulement dessinés autrement.
-   Aucune police embarquée : capitales gravées (empattements dramatiques) par les polices du système. */
+   Capitales gravées (empattements dramatiques) par les polices du système, sauf Cinzel et Cormorant Garamond des cartes de carrousel (embarquées, OFL). */
 
 /* ───── La nef : obsidienne, grain, une lueur de braise au pied de la page ───── */
 [data-skin-region="shell"] {
@@ -693,3 +693,28 @@
   [data-skin-region="header"] [data-skin-part="header-group"] { min-width: 0; max-width: 100%; }
   [data-skin-region="header"] [data-skin-part="socials"] { flex-wrap: wrap; min-width: 0; max-width: 100%; }
 }
+
+/* ───── Cartes de carrousel du blog (module blog-cards) : image fixe, lue sur des sondes ; dalle OPAQUE, capitales Cinzel et texte Cormorant embarqués pour un rendu identique partout ───── */
+@font-face { font-family: "Cinzel Cartes"; src: url(skin:fonts/cinzel-700.woff2) format("woff2"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "Cormorant Cartes"; src: url(skin:fonts/cormorant-garamond-600.woff2) format("woff2"); font-weight: 600; font-style: normal; }
+@font-face { font-family: "Cormorant Cartes"; src: url(skin:fonts/cormorant-garamond-600-italic.woff2) format("woff2"); font-weight: 600; font-style: italic; }
+[data-skin-part="blog-cards.card"] {
+  background-color: var(--v-bg);
+  background-image: url(skin:images/braises.svg);
+  background-size: 60% auto;
+  background-position: bottom;
+  background-repeat: no-repeat;
+  color: var(--v-fg);
+  font-family: "Cormorant Cartes", var(--v-font);
+}
+[data-skin-part="blog-cards.page"] { background-color: var(--v-surface); border: 3px solid var(--v-line); border-radius: 0; box-shadow: 0 8px 24px rgb(0 0 0 / 0.5); color: var(--v-fg); }
+[data-skin-part="blog-cards.card-title"] { color: var(--sk-color-heading); font-family: "Cinzel Cartes", var(--sk-font-heading); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+[data-skin-part="blog-cards.card-text"] { color: var(--v-fg); font-family: "Cormorant Cartes", var(--v-font); font-weight: 600; }
+[data-skin-part="blog-cards.card-number"] { color: var(--v-muted); font-family: "Cinzel Cartes", var(--sk-font-heading); font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; }
+[data-skin-part="blog-cards.card-rule"] { background-color: var(--v-line); border: 0; border-radius: 0; }
+[data-skin-part="blog-cards.card-ornament"] { color: var(--v-line); background-color: transparent; background-image: url(skin:images/separateur.svg); background-position: center; background-repeat: no-repeat; background-size: contain; border: 0; }
+[data-skin-part="blog-cards.card-corner"] { color: var(--v-line); border: 2px solid var(--v-line); background-color: transparent; }
+[data-skin-part="blog-cards.card-cover"] { background-color: var(--v-bg); border: 3px solid var(--v-line); border-radius: 0; box-shadow: 0 6px 16px rgb(0 0 0 / 0.5); }
+[data-skin-part="blog-cards.card-cta"] { background-color: var(--v-bg); color: var(--sk-color-heading); border: 2px solid var(--v-line); border-radius: 0; font-family: "Cinzel Cartes", var(--sk-font-heading); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+[data-skin-part="blog-cards.card-logo"] { color: var(--sk-color-heading); font-family: "Cinzel Cartes", var(--sk-font-heading); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+[data-skin-part="blog-cards.card-quote"] { color: var(--v-fg); font-family: "Cormorant Cartes", var(--v-font); font-weight: 600; font-style: italic; border: 0; border-left: 6px solid var(--v-line); background-color: transparent; }
