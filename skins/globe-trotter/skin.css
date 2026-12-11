@@ -2,7 +2,7 @@
    Un skin ne change que l'APPARENCE : les mêmes éléments, aux mêmes endroits dans le code, seulement dessinés autrement.
    Tous les dessins (crêtes, courbes de niveau, fougères, traces, herbes, oiseaux, boussole, bord déchiré) sont des masques
    vectoriels écrits par programme, colorés par les jetons de chaque mode : un seul dessin, deux ambiances.
-   Aucune police embarquée : empattements humanistes du système.
+   Empattements humanistes du système, sauf la Source Serif 4 des cartes de carrousel (embarquée, OFL).
    Personnalisation (1.1.0) : les couleurs du carnet se lisent par var(--sk-cz-x, repli), le repli étant la valeur livrée ; les ombres portées gardent les jetons du skin
    (le cœur n'autorise les variables de personnalisation que dans les couleurs, fonds, bordures et contours). */
 
@@ -522,3 +522,27 @@
   @keyframes lueur-respire { from { opacity: 0.8; } to { opacity: 1; } }
   [data-skin-region="header"]::before { animation: oiseaux-derive 18s ease-in-out infinite alternate; }
 }
+
+/* ───── Cartes de carrousel du blog (module blog-cards) : image fixe, lue sur des sondes ; feuillet OPAQUE, serif embarquée pour un rendu identique partout ───── */
+@font-face { font-family: "Source Serif Cartes"; src: url(skin:fonts/source-serif-4-400.woff2) format("woff2"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "Source Serif Cartes"; src: url(skin:fonts/source-serif-4-700.woff2) format("woff2"); font-weight: 700; font-style: normal; }
+[data-skin-part="blog-cards.card"] {
+  background-color: var(--v-bg);
+  background-image: url(skin:images/relief.svg);
+  background-size: 100% auto;
+  background-position: bottom;
+  background-repeat: no-repeat;
+  color: var(--v-fg);
+  font-family: "Source Serif Cartes", var(--v-font);
+}
+[data-skin-part="blog-cards.page"] { background-color: var(--v-surface); border: 2px solid var(--v-fg); border-radius: 0.4rem; box-shadow: 0 6px 18px rgb(10 18 14 / 0.3); color: var(--v-fg); }
+[data-skin-part="blog-cards.card-title"] { color: var(--v-accent); font-family: "Source Serif Cartes", var(--sk-font-heading); font-weight: 700; }
+[data-skin-part="blog-cards.card-text"] { color: var(--v-fg); font-family: "Source Serif Cartes", var(--v-font); font-weight: 400; }
+[data-skin-part="blog-cards.card-number"] { color: var(--v-muted); font-family: "Source Serif Cartes", var(--v-font); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+[data-skin-part="blog-cards.card-rule"] { background-color: var(--v-accent2); border: 0; border-radius: 0; }
+[data-skin-part="blog-cards.card-ornament"] { color: var(--v-accent2); background-color: transparent; border: 2px dashed var(--v-accent2); }
+[data-skin-part="blog-cards.card-corner"] { color: var(--v-accent); border: 2px solid var(--v-accent); background-color: transparent; }
+[data-skin-part="blog-cards.card-cover"] { background-color: var(--v-bg); border: 2px solid var(--v-fg); border-radius: 0.4rem; box-shadow: 0 4px 12px rgb(10 18 14 / 0.3); }
+[data-skin-part="blog-cards.card-cta"] { background-color: var(--v-accent2); color: #1c2a1a; border: 2px solid var(--v-fg); border-radius: 0.5rem; font-family: "Source Serif Cartes", var(--sk-font-heading); font-weight: 700; }
+[data-skin-part="blog-cards.card-logo"] { color: var(--v-fg); font-family: "Source Serif Cartes", var(--sk-font-heading); font-weight: 700; }
+[data-skin-part="blog-cards.card-quote"] { color: var(--v-fg); font-family: "Source Serif Cartes", var(--v-font); font-weight: 400; font-style: italic; border: 0; border-left: 6px solid var(--v-accent2); background-color: transparent; }

@@ -9,7 +9,7 @@
     "fr": "Un carnet de terrain posé sur un sol de forêt : crêtes dans la brume, courbes de niveau, fougères et traces de sabots. Clair à l'aube, sombre à la tombée de la nuit.",
     "en": "A field notebook lying on a forest floor: misty ridges, contour lines, ferns and hoof tracks. Light at dawn, dark at dusk."
   },
-  "version": "1.1.1",
+  "version": "1.2.0",
   "minCore": "0.44.0",
   "author": {
     "name": "Équipe Curiosa"
@@ -56,6 +56,28 @@
     }
   ],
   "assets": [
+    {
+      "file": "fonts/source-serif-4-400.woff2",
+      "kind": "font",
+      "family": "Source Serif Cartes",
+      "weight": "400",
+      "style": "normal",
+      "license": "OFL-1.1",
+      "licenseFile": "LICENSES/source-serif-4-OFL.txt",
+      "author": "Adobe",
+      "source": "https://github.com/adobe-fonts/source-serif"
+    },
+    {
+      "file": "fonts/source-serif-4-700.woff2",
+      "kind": "font",
+      "family": "Source Serif Cartes",
+      "weight": "700",
+      "style": "normal",
+      "license": "OFL-1.1",
+      "licenseFile": "LICENSES/source-serif-4-OFL.txt",
+      "author": "Adobe",
+      "source": "https://github.com/adobe-fonts/source-serif"
+    },
     {
       "file": "images/boussole.svg",
       "kind": "image",

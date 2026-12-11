@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## globe-trotter 1.2.0
+
+**Français.** Les cartes de carrousel du blog prennent l'allure du skin : fond de forêt à relief en bas, feuillet de carnet encadré, titres et texte en serif embarquée et filet doré.
+
+**English.** The blog carousel cards now take on the skin's look: forest background with a relief line at the bottom, a framed notebook sheet, titles and text in an embedded serif and a golden rule.
+
 ## financier 1.1.0
 
 **Français.** Les cartes de carrousel du blog prennent l'allure du skin : feuillet opaque à ombre franche sur fond de couleur, titres en serif embarquée, bande surligneur en bas et bouton surligné.
