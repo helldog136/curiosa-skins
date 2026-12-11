@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## pirates 1.2.0
+
+**Français.** Les cartes de carrousel du blog prennent l'allure du skin : fond de mer avec une houle en bas, parchemin à bord de bois, titres en capitales, filet de corde. Aucune police ajoutée.
+
+**English.** The blog carousel cards now take on the skin's look: sea background with a swell at the bottom, a wood-bordered parchment, capital titles and a rope rule. No font added.
+
 ## brutaliste-clair 1.2.0
 
 **Français.** Les cartes de carrousel du blog prennent l'allure du skin : fond jaune, feuillet blanc à gros trait noir et ombre franche, titres en capitales Archivo Black, texte en Space Mono. Aucune police ajoutée.

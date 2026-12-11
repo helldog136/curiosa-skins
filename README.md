@@ -13,7 +13,7 @@ Catalogue officiel des skins de [Curiosa](https://github.com/helldog136/Curiosa)
 | Globe-trotter / Globe-trotter | 1.2.0 | clair, sombre / light, dark | `skins/globe-trotter` |
 | Féodal / Feudal | 1.1.3 | clair, sombre / light, dark | `skins/feodal` |
 | Financier | 1.1.0 | clair, sombre / light, dark | `skins/financier` |
-| Pirates / Pirates | 1.1.3 | clair, sombre / light, dark | `skins/pirates` |
+| Pirates / Pirates | 1.2.0 | clair, sombre / light, dark | `skins/pirates` |
 | Nef de braise / Ember nave | 1.2.0 | sombre, clair / dark, light | `skins/nef-de-braise` |
 | Rétro néon / Retro neon | 1.2.0 | sombre / dark | `skins/retro-neon` |
 | Steampunk victorien / Victorian steampunk | 1.1.3 | sombre, clair / dark, light | `skins/steampunk-victorien` |
