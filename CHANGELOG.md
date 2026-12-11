@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## nef-de-braise 1.2.1
+
+**Français.** Texte seul : le journal de la 1.2.0 annonçait un séparateur à flamme sur les cartes de carrousel ; le module ne le dessine pas (seul le filet sous les titres apparaît). Le reste (dalle d'obsidienne cerclée d'or, titres en capitales gravées) est bien rendu. L'habillage ne change pas.
+
+**English.** Text only: the 1.2.0 entry announced a flame divider on the carousel cards; the module does not draw it (only the rule under the titles appears). The rest (obsidian slab ringed in gold, engraved capital titles) is rendered. The look does not change.
+
 ## steampunk-victorien 1.2.1
 
 **Français.** Texte seul : le journal de la 1.2.0 annonçait des rouages en séparateur sur les cartes de carrousel ; le module ne les dessine pas (seul un court trait sous les titres apparaît). Précision : le fond de damas est sombre en mode sombre et beige en mode clair. Le reste (feuillet de papier vieilli à bord de laiton, titres en serif) est bien rendu. L'habillage ne change pas.
