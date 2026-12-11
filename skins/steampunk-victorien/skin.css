@@ -588,3 +588,17 @@
 [data-skin-part="search"][data-variant="list"] { flex-wrap: wrap; }
 [data-skin-part="search"][data-variant="list"] [data-skin-part="input"] { flex: 1 1 12rem; min-width: min(12rem, 100%); }
 [data-skin-part="search"][data-variant="list"] [data-skin-part="button"] { flex: 0 1 auto; max-width: 100%; }
+
+/* ───── Cartes de carrousel du blog (module blog-cards) : image fixe, lue sur des sondes ; damas en fond, feuillet OPAQUE à bord de laiton, titres Vapeur Titre et texte Vapeur Texte déjà embarqués, rouages en séparateur ───── */
+[data-skin-part="blog-cards.card"] { background-color: var(--v-bg); background-image: url(skin:images/damas.svg); color: var(--v-fg); font-family: var(--v-font); }
+[data-skin-part="blog-cards.page"] { background-color: var(--v-surface); border: 3px solid var(--v-line); border-radius: 0; box-shadow: 0 8px 20px rgb(0 0 0 / 0.45); color: var(--v-fg); }
+[data-skin-part="blog-cards.card-title"] { color: var(--v-fg); font-family: var(--sk-font-heading); font-weight: 700; letter-spacing: 0.02em; }
+[data-skin-part="blog-cards.card-text"] { color: var(--v-fg); font-family: var(--v-font); font-weight: 400; }
+[data-skin-part="blog-cards.card-number"] { color: var(--v-muted); font-family: var(--sk-font-heading); font-style: italic; letter-spacing: 0.1em; }
+[data-skin-part="blog-cards.card-rule"] { background-color: var(--v-line); border: 0; border-radius: 0; }
+[data-skin-part="blog-cards.card-ornament"] { color: var(--v-line); background-color: transparent; background-image: url(skin:images/rouages.svg); background-position: center; background-repeat: no-repeat; background-size: contain; border: 0; }
+[data-skin-part="blog-cards.card-corner"] { color: var(--v-line); border: 3px solid var(--v-line); background-color: transparent; }
+[data-skin-part="blog-cards.card-cover"] { background-color: var(--v-surface); border: 3px solid var(--v-line); border-radius: 0; box-shadow: 0 6px 14px rgb(0 0 0 / 0.45); }
+[data-skin-part="blog-cards.card-cta"] { background-color: var(--v-accent); color: var(--v-accent-fg); border: 3px solid var(--v-line); border-radius: 0; font-family: var(--sk-font-heading); font-weight: 700; letter-spacing: 0.04em; }
+[data-skin-part="blog-cards.card-logo"] { color: var(--v-fg); font-family: var(--sk-font-heading); font-weight: 700; letter-spacing: 0.04em; }
+[data-skin-part="blog-cards.card-quote"] { color: var(--v-fg); font-family: var(--sk-font-heading); font-style: italic; border: 0; border-left: 6px solid var(--v-line); background-color: transparent; }
