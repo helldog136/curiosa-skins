@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## pirates 1.2.1
+
+**Français.** Texte seul : le journal de la 1.2.0 annonçait un filet de corde sur les cartes de carrousel ; le module ne le dessine pas (seul un court trait sous les titres apparaît). La mention est rectifiée, l'habillage ne change pas.
+
+**English.** Text only: the 1.2.0 entry announced a rope rule on the carousel cards; the module does not draw it (only a short line under the titles appears). The wording is corrected, the look does not change.
+
 ## curiosa 1.1.1
 
 **Français.** Texte seul : le journal de la 1.1.0 annonçait une rangée de briques en séparateur sur les cartes de carrousel ; le module dessine seulement un court trait sous les titres. La mention est rectifiée, l'habillage ne change pas.
