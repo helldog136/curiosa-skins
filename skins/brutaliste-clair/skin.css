@@ -203,3 +203,17 @@
 [data-skin-part="card"][data-kind="row"] [data-skin-part="heading"] [data-skin-part="link"] { display: block; min-width: 0; max-width: 100%; text-align: left; }
 /* Row summary: shown in full (no line clamp), so no hidden line is left lying on the thick black border. */
 [data-skin-part="card"][data-kind="row"] [data-skin-part="lead"] { display: block; overflow: visible; font-size: 0.9375rem; line-height: 1.55; }
+
+/* ───── Cartes de carrousel du blog (module blog-cards) : image fixe, lue sur des sondes ; fond jaune, feuillet blanc OPAQUE à ombre franche, capitales Archivo Black et texte Space Mono déjà embarqués ───── */
+[data-skin-part="blog-cards.card"] { background-color: #ffd60a; color: var(--v-fg); font-family: var(--v-font); }
+[data-skin-part="blog-cards.page"] { background-color: var(--v-surface); border: 4px solid var(--v-fg); border-radius: 0; box-shadow: 8px 8px 0 var(--v-fg); color: var(--v-fg); }
+[data-skin-part="blog-cards.card-title"] { color: var(--v-fg); font-family: var(--sk-font-heading); font-weight: 400; text-transform: uppercase; letter-spacing: 0; }
+[data-skin-part="blog-cards.card-text"] { color: var(--v-fg); font-family: var(--v-font); font-weight: 400; }
+[data-skin-part="blog-cards.card-number"] { color: var(--v-muted); font-family: var(--v-font); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+[data-skin-part="blog-cards.card-rule"] { background-color: var(--v-fg); border: 0; border-radius: 0; }
+[data-skin-part="blog-cards.card-ornament"] { color: var(--v-fg); background-color: transparent; background-image: repeating-linear-gradient(90deg, var(--v-fg) 0 12px, transparent 12px 20px); border: 0; }
+[data-skin-part="blog-cards.card-corner"] { color: var(--v-fg); border: 3px solid var(--v-fg); background-color: transparent; }
+[data-skin-part="blog-cards.card-cover"] { background-color: var(--v-surface); border: 4px solid var(--v-fg); border-radius: 0; box-shadow: 6px 6px 0 var(--v-fg); }
+[data-skin-part="blog-cards.card-cta"] { background-color: var(--v-accent); color: var(--v-accent-fg); border: 3px solid var(--v-fg); border-radius: 0; box-shadow: 4px 4px 0 var(--v-fg); font-family: var(--sk-font-heading); font-weight: 400; text-transform: uppercase; }
+[data-skin-part="blog-cards.card-logo"] { color: var(--v-fg); font-family: var(--sk-font-heading); font-weight: 400; text-transform: uppercase; }
+[data-skin-part="blog-cards.card-quote"] { color: var(--v-fg); font-family: var(--v-font); font-weight: 700; border: 0; border-left: 8px solid var(--v-fg); background-color: transparent; }
