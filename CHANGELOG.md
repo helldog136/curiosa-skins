@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## curiosa 1.1.0
+
+**Français.** Les cartes de carrousel du blog prennent l'allure du skin : tiroir crème (nuit d'encre en mode sombre) à bord arrondi, titres en Curiosa Titre, numéro en gris sourd, rangée de briques en séparateur. Aucune police ajoutée.
+
+**English.** The blog carousel cards now take on the skin's look: a cream drawer (ink night in dark mode) with rounded edges, titles in Curiosa Titre, a muted number and a row of bricks as separator. No font added.
+
 ## nef-de-braise 1.2.0
 
 **Français.** Les cartes de carrousel du blog prennent l'allure du skin : dalle d'obsidienne cerclée d'or, titres en capitales gravées, filet et séparateur à flamme.
