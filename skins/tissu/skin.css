@@ -723,3 +723,17 @@
 @media (min-width: 40rem) and (max-width: 63.99rem) {
   [data-skin-region="header"][data-header-layout="classic"] [data-skin-region="tools"] { max-width: 20rem; row-gap: 0.25rem; }
 }
+
+/* ───── Cartes de carrousel du blog (module blog-cards) : image fixe, lue sur des sondes ; fond de feutre, étiquette de tissu OPAQUE aux bords doux, titres Tissu Titre et texte Tissu Texte déjà embarqués, point de croix et fil d'aiguille ───── */
+[data-skin-part="blog-cards.card"] { background-color: var(--v-bg); background-image: url(skin:images/feutre.svg); background-size: 160px 160px; color: var(--v-fg); font-family: var(--v-font); }
+[data-skin-part="blog-cards.page"] { background-color: var(--v-surface); border: 3px dashed var(--v-accent); border-radius: var(--sk-radius-card); box-shadow: 0 8px 20px rgb(59 43 37 / 0.2); color: var(--v-fg); }
+[data-skin-part="blog-cards.card-title"] { color: var(--v-fg); font-family: var(--sk-font-heading); }
+[data-skin-part="blog-cards.card-text"] { color: var(--v-fg); font-family: var(--v-font); }
+[data-skin-part="blog-cards.card-number"] { color: var(--v-muted); font-family: "Tissu Broderie", var(--sk-font-heading); letter-spacing: 0.08em; }
+[data-skin-part="blog-cards.card-rule"] { background-color: var(--v-accent); border: 0; border-radius: 9999px; }
+[data-skin-part="blog-cards.card-ornament"] { color: var(--v-accent); background-color: transparent; background-image: url(skin:images/aiguille-fil.svg); background-position: center; background-repeat: no-repeat; background-size: contain; border: 0; }
+[data-skin-part="blog-cards.card-corner"] { color: var(--v-accent); border: 3px dashed var(--v-accent); background-color: transparent; }
+[data-skin-part="blog-cards.card-cover"] { background-color: var(--v-surface); border: 3px dashed var(--v-accent); border-radius: var(--sk-radius-card); box-shadow: 0 6px 14px rgb(59 43 37 / 0.2); }
+[data-skin-part="blog-cards.card-cta"] { background-color: var(--v-accent); color: var(--v-accent-fg); border: 0; border-radius: 9999px; font-family: "Tissu Broderie", var(--sk-font-heading); }
+[data-skin-part="blog-cards.card-logo"] { color: var(--v-fg); font-family: "Tissu Broderie", var(--sk-font-heading); }
+[data-skin-part="blog-cards.card-quote"] { color: var(--v-fg); font-family: var(--v-font); font-style: italic; border: 0; border-left: 6px dashed var(--v-accent); background-color: transparent; }

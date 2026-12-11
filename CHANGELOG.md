@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## tissu 1.2.0
+
+**Français.** Les cartes de carrousel du blog prennent l'allure du skin : fond de feutre, étiquette de tissu à bord de couture pointillé, titres arrondis, fil d'aiguille en séparateur. Aucune police ajoutée.
+
+**English.** The blog carousel cards now take on the skin's look: felt background, a fabric label with a dashed stitched edge, rounded titles and a needle thread as separator. No font added.
+
 ## pirates 1.2.0
 
 **Français.** Les cartes de carrousel du blog prennent l'allure du skin : fond de mer avec une houle en bas, parchemin à bord de bois, titres en capitales, filet de corde. Aucune police ajoutée.

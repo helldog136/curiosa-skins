@@ -17,7 +17,7 @@ Catalogue officiel des skins de [Curiosa](https://github.com/helldog136/Curiosa)
 | Nef de braise / Ember nave | 1.2.0 | sombre, clair / dark, light | `skins/nef-de-braise` |
 | Rétro néon / Retro neon | 1.2.0 | sombre / dark | `skins/retro-neon` |
 | Steampunk victorien / Victorian steampunk | 1.1.3 | sombre, clair / dark, light | `skins/steampunk-victorien` |
-| Tissu / Fabric | 1.1.3 | clair, sombre / light, dark | `skins/tissu` |
+| Tissu / Fabric | 1.2.0 | clair, sombre / light, dark | `skins/tissu` |
 | Verre et dégradés doux / Soft glass | 1.2.0 | clair, sombre / light, dark | `skins/verre-doux` |
 
 Les versions 1.1.x habillent la recherche dans le site (pièces `search` et `mark`, champ et mot mis en valeur) et demandent le cœur 0.6.3 ou plus. La 1.1.1 corrige la mise en page des en-têtes à petite largeur (en-têtes sobre, à deux rangées et classique) et les cibles tactiles de 44 px.
