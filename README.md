@@ -8,7 +8,7 @@ Catalogue officiel des skins de [Curiosa](https://github.com/helldog136/Curiosa)
 | Skin | Version | Modes | Dossier / Folder |
 |---|---|---|---|
 | Brutaliste clair / Light brutalist | 1.1.4 | clair / light | `skins/brutaliste-clair` |
-| Curiosa / Curiosa | 1.0.2 | clair, sombre / light, dark | `skins/curiosa` |
+| Curiosa / Curiosa | 1.1.0 | clair, sombre / light, dark | `skins/curiosa` |
 | Éditorial papier / Editorial paper | 1.1.4 | clair, sombre / light, dark | `skins/editorial-papier` |
 | Globe-trotter / Globe-trotter | 1.2.0 | clair, sombre / light, dark | `skins/globe-trotter` |
 | Féodal / Feudal | 1.1.3 | clair, sombre / light, dark | `skins/feodal` |
@@ -26,8 +26,8 @@ Les versions 1.1.x habillent la recherche dans le site (pièces `search` et `mar
 La 1.1.2 (1.0.1 pour Curiosa) habille l'affichage en liste du cœur 0.6.18 (lignes `card` `data-kind="row"` et champ `search` `data-variant="list"`) ; les anciennes règles `list-item` du mode liste sont retirées.
 *Version 1.1.2 (1.0.1 for Curiosa) styles the core 0.6.18 list display (`card` `data-kind="row"` rows and the `search` `data-variant="list"` field); the old `list-item` rules of the list mode are removed.*
 
-La 1.1.3 (1.0.2 pour Curiosa) corrige le débordement horizontal d'Éditorial papier à 390 px (cartes de pastille de couleur et de phrase à copier) et ajoute un README bilingue à chaque skin de site.
-*Version 1.1.3 (1.0.2 for Curiosa) fixes Editorial paper's horizontal overflow at 390 px (colour swatch and copy-phrase cards) and gives every site skin a bilingual README.*
+La 1.1.3 (1.1.0 pour Curiosa) corrige le débordement horizontal d'Éditorial papier à 390 px (cartes de pastille de couleur et de phrase à copier) et ajoute un README bilingue à chaque skin de site.
+*Version 1.1.3 (1.1.0 for Curiosa) fixes Editorial paper's horizontal overflow at 390 px (colour swatch and copy-phrase cards) and gives every site skin a bilingual README.*
 
 Financier 1.0.0 est une fintech éditoriale (bourse, bitcoin et altcoins : page blanche sur fond de couleur, titres serif, surligneur, tuiles, bougies) ; il demande le cœur 0.44.0 ou plus et déclare une personnalisation (trois ambiances : Bourse, Bitcoin, Altcoin ; couleur d'accent et surligneur en accès direct). Il ne donne aucun conseil financier : seul l'aspect change.
 *Financier 1.0.0 is an editorial fintech look (stocks, bitcoin and altcoins: white page on a coloured backdrop, serif headings, highlighter, tiles, candlesticks); it needs core 0.44.0 or later and declares a customization (three looks: Bourse, Bitcoin, Altcoin; accent colour and highlighter within direct reach). It gives no financial advice: only the look changes.*
