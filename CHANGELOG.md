@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## curiosa 1.1.1
+
+**Français.** Texte seul : le journal de la 1.1.0 annonçait une rangée de briques en séparateur sur les cartes de carrousel ; le module dessine seulement un court trait sous les titres. La mention est rectifiée, l'habillage ne change pas.
+
+**English.** Text only: the 1.1.0 entry announced a row of bricks as separator on the carousel cards; the module draws only a short line under the titles. The wording is corrected, the look does not change.
+
 ## steampunk-victorien 1.2.0
 
 **Français.** Les cartes de carrousel du blog prennent l'allure du skin : fond de damas sombre, feuillet de papier vieilli à bord de laiton, titres en serif, rouages en séparateur. Aucune police ajoutée.
