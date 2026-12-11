@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## steampunk-victorien 1.2.0
+
+**Français.** Les cartes de carrousel du blog prennent l'allure du skin : fond de damas sombre, feuillet de papier vieilli à bord de laiton, titres en serif, rouages en séparateur. Aucune police ajoutée.
+
+**English.** The blog carousel cards now take on the skin's look: dark damask background, an aged-paper sheet with a brass edge, serif titles and cogs as separator. No font added.
+
 ## feodal 1.3.0
 
 **Français.** Les cartes de carrousel du blog prennent l'allure du skin : fond de pierre, parchemin à bord doré, titres gravés en capitales, frise en séparateur. Aucune police ajoutée.
