@@ -6,6 +6,12 @@
 
 **English.** The blog carousel cards now take on the skin's look: a cream drawer (ink night in dark mode) with rounded edges, titles in Curiosa Titre, a muted number and a row of bricks as separator. No font added.
 
+## nef-de-braise 1.2.0
+
+**Français.** Les cartes de carrousel du blog prennent l'allure du skin : dalle d'obsidienne cerclée d'or, titres en capitales gravées, filet et séparateur à flamme.
+
+**English.** The blog carousel cards now take on the skin's look: an obsidian slab ringed in gold, titles in engraved capitals, a rule and a flame divider.
+
 ## globe-trotter 1.2.0
 
 **Français.** Les cartes de carrousel du blog prennent l'allure du skin : fond de forêt à relief en bas, feuillet de carnet encadré, titres et texte en serif embarquée et filet doré.
