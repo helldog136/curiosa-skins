@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## editorial-papier 1.2.0
+
+**Français.** Les cartes de carrousel du blog prennent l'allure du skin : papier crème grainé (encre en mode sombre), feuillet à double filet, titres en serif, numéro en italique. Aucune police ajoutée.
+
+**English.** The blog carousel cards now take on the skin's look: grainy cream paper (ink in dark mode), a double-ruled sheet, serif titles and an italic number. No font added.
+
 ## tissu 1.2.0
 
 **Français.** Les cartes de carrousel du blog prennent l'allure du skin : fond de feutre, étiquette de tissu à bord de couture pointillé, titres arrondis, fil d'aiguille en séparateur. Aucune police ajoutée.
