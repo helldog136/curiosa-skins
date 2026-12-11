@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## brutaliste-clair 1.2.0
+
+**Français.** Les cartes de carrousel du blog prennent l'allure du skin : fond jaune, feuillet blanc à gros trait noir et ombre franche, titres en capitales Archivo Black, texte en Space Mono. Aucune police ajoutée.
+
+**English.** The blog carousel cards now take on the skin's look: yellow background, white sheet with a thick black border and a hard shadow, titles in Archivo Black capitals, text in Space Mono. No font added.
+
 ## curiosa 1.1.0
 
 **Français.** Les cartes de carrousel du blog prennent l'allure du skin : tiroir crème (nuit d'encre en mode sombre) à bord arrondi, titres en Curiosa Titre, numéro en gris sourd, rangée de briques en séparateur. Aucune police ajoutée.
