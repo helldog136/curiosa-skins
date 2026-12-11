@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## editorial-papier 1.2.1
+
+**Français.** Texte seul : le journal de la 1.2.0 annonçait un feuillet à double filet sur les cartes de carrousel ; le module dessine le feuillet avec un seul filet ; la double ligne n'est pas rendue. La mention est rectifiée, l'habillage ne change pas.
+
+**English.** Text only: the 1.2.0 entry announced a double-ruled sheet on the carousel cards; the module draws the sheet with a single rule; the double line is not rendered. The wording is corrected, the look does not change.
+
 ## tissu 1.2.1
 
 **Français.** Texte seul : le journal de la 1.2.0 annonçait un fil d'aiguille en séparateur sur les cartes de carrousel ; le module ne le dessine pas (seul un court trait sous les titres apparaît). La mention est rectifiée, l'habillage ne change pas.
