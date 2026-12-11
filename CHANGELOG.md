@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## feodal 1.3.0
+
+**Français.** Les cartes de carrousel du blog prennent l'allure du skin : fond de pierre, parchemin à bord doré, titres gravés en capitales, frise en séparateur. Aucune police ajoutée.
+
+**English.** The blog carousel cards now take on the skin's look: stone background, a parchment with a golden edge, engraved capital titles and a frieze as separator. No font added.
+
 ## editorial-papier 1.2.0
 
 **Français.** Les cartes de carrousel du blog prennent l'allure du skin : papier crème grainé (encre en mode sombre), feuillet à double filet, titres en serif, numéro en italique. Aucune police ajoutée.
