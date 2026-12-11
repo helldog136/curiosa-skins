@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## feodal 1.3.1
+
+**Français.** Texte seul : le journal de la 1.3.0 annonçait une frise en séparateur sur les cartes de carrousel ; le module ne la dessine pas (seul un court trait sous les titres apparaît). Le reste (fond de pierre, parchemin à bord doré, titres gravés en capitales) est bien rendu. L'habillage ne change pas.
+
+**English.** Text only: the 1.3.0 entry announced a frieze as separator on the carousel cards; the module does not draw it (only a short line under the titles appears). The rest (stone background, parchment with a golden edge, engraved capital titles) is rendered. The look does not change.
+
 ## editorial-papier 1.2.1
 
 **Français.** Texte seul : le journal de la 1.2.0 annonçait un feuillet à double filet sur les cartes de carrousel ; le module dessine le feuillet avec un seul filet ; la double ligne n'est pas rendue. La mention est rectifiée, l'habillage ne change pas.
