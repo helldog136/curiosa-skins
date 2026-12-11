@@ -22,7 +22,7 @@ Le skin suit le mode de l'appareil, et le public peut choisir « Clair », « So
 
 ## Polices et images
 
-Deux familles sont embarquées, pour les cartes de carrousel du blog seulement : Cinzel (gras) et Cormorant Garamond (demi-gras et demi-gras italique), SIL OFL 1.1, licences dans `LICENSES/`. Le reste du skin utilise les polices du système ; rien n'est chargé depuis un autre site. Les images (arcature, braises, coins, flamme, grain, rosace, séparateur, vitrail) sont des dessins vectoriels écrits par programme pour ce skin, sans élément tiers : domaine public (CC0). Licences : dossier `LICENSES/`. Aucune marque, aucun logo, aucune œuvre existante.
+Deux familles de polices (trois fichiers) sont embarquées, pour les cartes de carrousel du blog seulement : Cinzel (gras) et Cormorant Garamond (demi-gras et demi-gras italique), SIL OFL 1.1, licences dans `LICENSES/`. Le reste du skin utilise les polices du système ; rien n'est chargé depuis un autre site. Les images (arcature, braises, coins, flamme, grain, rosace, séparateur, vitrail) sont des dessins vectoriels écrits par programme pour ce skin, sans élément tiers : domaine public (CC0). Licences : dossier `LICENSES/`. Aucune marque, aucun logo, aucune œuvre existante.
 
 ## Côté technique
 
@@ -54,7 +54,7 @@ The skin follows the device mode, and visitors can pick "Light", "Dark" or "Auto
 
 ## Fonts and images
 
-Two families are embedded, for the blog carousel cards only: Cinzel (bold) and Cormorant Garamond (semibold and semibold italic), SIL OFL 1.1, licences in `LICENSES/`. The rest of the skin uses the system fonts; nothing is loaded from another site. The images (arcading, embers, corners, flame, grain, rose window, divider, stained glass) are vector drawings written by program for this skin, with no third-party element: public domain (CC0). Licences: `LICENSES/` folder. No brand, no logo, no existing work.
+Two font families (three files) are embedded, for the blog carousel cards only: Cinzel (bold) and Cormorant Garamond (semibold and semibold italic), SIL OFL 1.1, licences in `LICENSES/`. The rest of the skin uses the system fonts; nothing is loaded from another site. The images (arcading, embers, corners, flame, grain, rose window, divider, stained glass) are vector drawings written by program for this skin, with no third-party element: public domain (CC0). Licences: `LICENSES/` folder. No brand, no logo, no existing work.
 
 ## Technical side
 
