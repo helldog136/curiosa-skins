@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## globe-trotter 1.3.0
+
+**Français.** Nouveau : « Mode Noël », un réglage éteint par défaut (groupe « Fêtes »). Allumé, l’accent passe à la canneberge (valeur fixe en clair et en sombre, lisible) et le soleil reste doré, avec une neige légère et une guirlande fine en haut de la page ; le décor disparaît à l'impression et en contraste renforcé. Éteint, le rendu reste celui de la 1.2.0, vos couleurs choisies comprises. Aucune image ajoutée. Limites : les ombres portées, la lueur du ciel et les boutons du module boutique gardent leur couleur d'origine.
+
+**English.** New: "Christmas mode", a setting that is off by default (group "Festive"). When on, the accent turns cranberry (fixed value for light and dark, readable) and the sun stays gold, with light snow and a thin garland at the top of the page; the decoration disappears in print and high-contrast. When off, the render is the same as 1.2.0, including your chosen colours. No image added. Limits: drop shadows, the sky glow and the shop module buttons keep their original colour.
+
 ## feodal 1.4.0
 
 **Français.** Nouveau réglage « Mode Noël » (Admin > Apparence > Personnaliser, éteint par défaut) : bannière cramoisie, filet or, accents canneberge et sapin (valeurs propres au mode clair et au mode sombre, teintes écartées de « danger » et « ok »), ampoules sur les fanions, neige. Éteint, le rendu est identique à la 1.3.2. Décor en dégradés CSS, sans image, absent à l'impression et en contraste renforcé. Limite : le bouton du module boutique garde sa couleur d'accent.
