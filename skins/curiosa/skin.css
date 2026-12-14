@@ -608,12 +608,12 @@ hr[data-skin-part="divider"] {
    Lu comme --sk-cz-noel (1 allumé, 0 éteint) dans des color-mix() ou en transparence : éteint, chaque couleur redevient EXACTEMENT celle d'avant et les décors sont transparents.
    Canneberge (le sapin est défini mais non utilisé) : valeurs fixes par mode (clair / sombre), lisibles (AA) et à distance de teinte de « danger » et « ok ». Allumé, la canneberge remplace l'accent.
    Les règles de couleur sont générées à partir de celles ci-dessus : mêmes sélecteurs, mêmes propriétés. Décor en dégradés CSS : aucune image, aucune licence à déclarer. */
-[data-skin-region="shell"] { --sk-noel-a: #8f1c5c; --sk-noel-b: #1a5f4d; --sk-noel-c: #fffaf2; --sk-noel-d: #fffaf2; }
+[data-skin-region="shell"], [data-skin-region="tray"], [data-skin-region="backdrop"], [data-skin-part="skip-link"] { --sk-noel-a: #8f1c5c; --sk-noel-b: #1a5f4d; --sk-noel-c: #fffaf2; --sk-noel-d: #fffaf2; }
 @media (prefers-color-scheme: dark) {
-  [data-skin-region="shell"] { --sk-noel-a: #ffb3c4; --sk-noel-b: #6fd6b8; --sk-noel-c: #2a1a10; --sk-noel-d: #2a1a10; }
+  [data-skin-region="shell"], [data-skin-region="tray"], [data-skin-region="backdrop"], [data-skin-part="skip-link"] { --sk-noel-a: #ffb3c4; --sk-noel-b: #6fd6b8; --sk-noel-c: #2a1a10; --sk-noel-d: #2a1a10; }
 }
-[data-mode="light"] [data-skin-region="shell"] { --sk-noel-a: #8f1c5c; --sk-noel-b: #1a5f4d; --sk-noel-c: #fffaf2; --sk-noel-d: #fffaf2; }
-[data-mode="dark"] [data-skin-region="shell"] { --sk-noel-a: #ffb3c4; --sk-noel-b: #6fd6b8; --sk-noel-c: #2a1a10; --sk-noel-d: #2a1a10; }
+[data-mode="light"] [data-skin-region="shell"], [data-mode="light"] [data-skin-region="tray"], [data-mode="light"] [data-skin-region="backdrop"], [data-mode="light"] [data-skin-part="skip-link"] { --sk-noel-a: #8f1c5c; --sk-noel-b: #1a5f4d; --sk-noel-c: #fffaf2; --sk-noel-d: #fffaf2; }
+[data-mode="dark"] [data-skin-region="shell"], [data-mode="dark"] [data-skin-region="tray"], [data-mode="dark"] [data-skin-region="backdrop"], [data-mode="dark"] [data-skin-part="skip-link"] { --sk-noel-a: #ffb3c4; --sk-noel-b: #6fd6b8; --sk-noel-c: #2a1a10; --sk-noel-d: #2a1a10; }
 [data-skin-part="panel"][data-kind="cta"] { background-color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); border-color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); color: color-mix(in srgb, var(--sk-noel-c) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent-fg)); outline: 1px solid color-mix(in srgb, color-mix(in srgb, var(--sk-noel-c) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent-fg)) 45%, transparent); }
 [data-skin-part="panel"][data-kind="cta"] :is([data-skin-part="heading"], [data-skin-part="prose"], [data-skin-part="lead"], p) { color: color-mix(in srgb, var(--sk-noel-c) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent-fg)); }
 [data-skin-part="panel"][data-kind="cta"] [data-skin-part="heading"]::before { background-color: color-mix(in srgb, var(--sk-noel-c) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent-fg)); }
