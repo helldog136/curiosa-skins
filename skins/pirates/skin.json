@@ -199,8 +199,8 @@
               "en": "Christmas mode"
             },
             "hint": {
-              "fr": "Rouge, vert et or, guirlande et neige.",
-              "en": "Red, green and gold, garland and snow."
+              "fr": "Canneberge et or, guirlande et neige.",
+              "en": "Cranberry and gold, garland and snow."
             },
             "default": false
           }
