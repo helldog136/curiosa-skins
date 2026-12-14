@@ -63,7 +63,6 @@
   color: var(--sk-color-heading);
   text-decoration: none;
 }
-[data-skin-part="brand"]::before { content: ""; flex: none; width: 30px; height: 30px; background: var(--v-fg); mask-image: url(skin:images/marque.svg); }
 [data-skin-part="brand"] img { max-height: 2.75rem; width: auto; }
 [data-skin-part="menu-toggle"] {
   min-height: var(--sk-target);
