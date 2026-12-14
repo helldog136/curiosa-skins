@@ -23,7 +23,7 @@ Le skin suit le mode de l'appareil ; le public peut choisir « Clair », « Somb
 
 ## Polices et images
 
-Une seule police est embarquée, pour les cartes de carrousel du blog seulement : Playfair Display Bold (SIL OFL 1.1, licence dans `LICENSES/`). Le reste du skin utilise les polices du système ; rien n'est chargé depuis un autre site. Les images (barres, bougies, collines, courbe, croix, marque, pistes) sont des dessins écrits par programme pour ce skin, sans élément tiers : domaine public (CC0). Ce sont des masques vectoriels colorés par le skin. Licences : dossier `LICENSES/`. Aucune marque, aucun logo, aucune œuvre existante.
+Une seule police est embarquée, pour les cartes de carrousel du blog seulement : Playfair Display Bold (SIL OFL 1.1, licence dans `LICENSES/`). Le reste du skin utilise les polices du système ; rien n'est chargé depuis un autre site. Les images (barres, bougies, collines, courbe, croix, pistes) sont des dessins écrits par programme pour ce skin, sans élément tiers : domaine public (CC0). Ce sont des masques vectoriels colorés par le skin. Licences : dossier `LICENSES/`. Aucune marque, aucun logo, aucune œuvre existante.
 
 ## Côté technique
 
@@ -60,7 +60,7 @@ The skin follows the device mode; visitors can pick "Light", "Dark" or "Auto" wi
 
 ## Fonts and images
 
-One font is bundled, for the blog carousel cards only: Playfair Display Bold (SIL OFL 1.1, licence in `LICENSES/`). The rest of the skin uses the system fonts; nothing is loaded from another site. The images (barres, candles, collines, courbe, croix, marque, pistes) are drawings written by program for this skin, with no third-party element: public domain (CC0). They are vector masks coloured by the skin. Licences: `LICENSES/` folder. No brand, no logo, no existing work.
+One font is bundled, for the blog carousel cards only: Playfair Display Bold (SIL OFL 1.1, licence in `LICENSES/`). The rest of the skin uses the system fonts; nothing is loaded from another site. The images (barres, candles, collines, courbe, croix, pistes) are drawings written by program for this skin, with no third-party element: public domain (CC0). They are vector masks coloured by the skin. Licences: `LICENSES/` folder. No brand, no logo, no existing work.
 
 ## Technical
 

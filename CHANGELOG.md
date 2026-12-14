@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## financier 1.3.0
+
+**Français.** Correctif : le petit emblème ajouté à côté du logo du site est retiré ; le logo du site s'affiche seul ; l'image devenue inutile est retirée du skin. Aucun texte, lien ni bouton n'est ajouté, retiré ou déplacé ; aucune nouvelle image.
+
+**English.** Fix: the small emblem added next to the site logo is removed; the site logo shows on its own; the image that is no longer used is removed from the skin. No text, link or button is added, removed or moved; no new image.
+
 ## nef-de-braise 1.4.0
 
 **Français.** Correctif : le petit emblème ajouté à côté du logo du site est retiré ; le logo du site s'affiche seul. Aucun texte, lien ni bouton n'est ajouté, retiré ou déplacé ; aucune nouvelle image.
