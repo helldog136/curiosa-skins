@@ -9,7 +9,7 @@
     "fr": "Un carnet de terrain posé sur un sol de forêt : crêtes dans la brume, courbes de niveau, fougères et traces de sabots. Clair à l'aube, sombre à la tombée de la nuit.",
     "en": "A field notebook lying on a forest floor: misty ridges, contour lines, ferns and hoof tracks. Light at dawn, dark at dusk."
   },
-  "version": "1.2.0",
+  "version": "1.3.0",
   "minCore": "0.44.0",
   "author": {
     "name": "Équipe Curiosa"
@@ -550,6 +550,28 @@
                 "min": 4.5
               }
             ]
+          }
+        ]
+      },
+      {
+        "id": "fete",
+        "label": {
+          "fr": "Fêtes",
+          "en": "Festive"
+        },
+        "controls": [
+          {
+            "id": "noel",
+            "type": "toggle",
+            "label": {
+              "fr": "Mode Noël",
+              "en": "Christmas mode"
+            },
+            "hint": {
+              "fr": "Accents canneberge et or, neige et guirlande légères",
+              "en": "Cranberry and gold accents, light snow and garland"
+            },
+            "default": false
           }
         ]
       }
