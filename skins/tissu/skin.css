@@ -119,13 +119,6 @@
   outline-offset: -5px;
   box-shadow: 0 4px 0 color-mix(in srgb, var(--v-accent) 58%, #000), 0 9px 14px -6px rgb(70 35 30 / .5);
 }
-[data-skin-part="brand"]::before {
-  content: "";
-  flex: none;
-  width: 1.9rem;
-  height: 1.9rem;
-  background: url(skin:images/pelote.svg) center / contain no-repeat;
-}
 [data-skin-part="brand"] img { max-height: 2.5rem; width: auto; }
 [data-skin-region="nav"] { grid-column: 1; }
 [data-skin-part="menu-toggle"] {
@@ -850,3 +843,8 @@
     background-repeat: no-repeat;
   }
 }
+
+/* En-tête « centré » (Apparence > Agencement de l'en-tête) : marque, menu et outils empilés et centrés, comme dans les autres skins. */
+[data-skin-region="header"][data-header-layout="centered"] { display: flex; flex-direction: column; align-items: center; text-align: center; }
+[data-skin-region="header"][data-header-layout="centered"] [data-skin-region="nav"] [data-skin-part="nav-list"] { justify-content: center; }
+[data-skin-region="header"][data-header-layout="centered"] [data-skin-region="tools"] { align-self: stretch; justify-content: center; }
