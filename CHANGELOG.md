@@ -6,11 +6,47 @@
 
 **English.** Fix: the "centred" header (Appearance > Header layout) is now honoured: brand, menu and tools stack and centre, like in the other skins. No text, link or button is added or removed; no new image.
 
+## feodal 1.5.0
+
+**Français.** Correctif : l'en-tête « centré » (Apparence > Agencement de l'en-tête) est maintenant respecté : marque, menu et outils s'empilent et se centrent, comme dans les autres skins ; le petit emblème ajouté à côté du logo du site est retiré ; le logo du site s'affiche seul. Aucun texte, lien ni bouton n'est ajouté ou retiré ; aucune nouvelle image.
+
+**English.** Fix: the "centred" header (Appearance > Header layout) is now honoured: brand, menu and tools stack and centre, like in the other skins; the small emblem added next to the site logo is removed; the site logo shows on its own. No text, link or button is added or removed; no new image.
+
+## steampunk-victorien 1.4.0
+
+**Français.** Correctif : l'en-tête « centré » (Apparence > Agencement de l'en-tête) est maintenant respecté : marque, menu et outils s'empilent et se centrent, comme dans les autres skins ; le petit emblème ajouté à côté du logo du site est retiré ; le logo du site s'affiche seul. Aucun texte, lien ni bouton n'est ajouté ou retiré ; aucune nouvelle image.
+
+**English.** Fix: the "centred" header (Appearance > Header layout) is now honoured: brand, menu and tools stack and centre, like in the other skins; the small emblem added next to the site logo is removed; the site logo shows on its own. No text, link or button is added or removed; no new image.
+
+## pirates 1.4.0
+
+**Français.** Correctif : l'en-tête « centré » (Apparence > Agencement de l'en-tête) est maintenant respecté : marque, menu et outils s'empilent et se centrent, comme dans les autres skins ; le petit emblème ajouté à côté du logo du site est retiré ; le logo du site s'affiche seul. Aucun texte, lien ni bouton n'est ajouté ou retiré ; aucune nouvelle image.
+
+**English.** Fix: the "centred" header (Appearance > Header layout) is now honoured: brand, menu and tools stack and centre, like in the other skins; the small emblem added next to the site logo is removed; the site logo shows on its own. No text, link or button is added or removed; no new image.
+
+## tissu 1.4.0
+
+**Français.** Correctif : l'en-tête « centré » (Apparence > Agencement de l'en-tête) est maintenant respecté : marque, menu et outils s'empilent et se centrent, comme dans les autres skins ; le petit emblème ajouté à côté du logo du site est retiré ; le logo du site s'affiche seul. Aucun texte, lien ni bouton n'est ajouté ou retiré ; aucune nouvelle image.
+
+**English.** Fix: the "centred" header (Appearance > Header layout) is now honoured: brand, menu and tools stack and centre, like in the other skins; the small emblem added next to the site logo is removed; the site logo shows on its own. No text, link or button is added or removed; no new image.
+
 ## brutaliste-clair 1.3.0
+
+**Français.** Nouveau : « Mode Noël », un réglage éteint par défaut (groupe « Fêtes »). Allumé, l'accent passe à la canneberge et le second accent au sapin (valeurs fixes en clair et en sombre, lisibles), avec une neige légère et une guirlande fine en haut de la page ; le décor disparaît à l'impression et en contraste renforcé. Éteint, le rendu reste celui de la 1.2.0. Le skin passe au contrat 4 (cœur 0.44.0 ou plus). Aucune image ajoutée. Limites : les ombres portées et les boutons du module boutique gardent leur couleur d'origine.
+
+**English.** New: "Christmas mode", a setting that is off by default (group "Festive"). When on, the accent turns cranberry and the second accent pine (fixed values for light and dark, readable), with light snow and a thin garland at the top of the page; the decoration disappears in print and high-contrast. When off, the render is the same as 1.2.0. The skin moves to contract 4 (core 0.44.0 or later). No image added. Limits: drop shadows and the shop module buttons keep their original colour.
 
 ## retro-neon 1.3.0
 
+**Français.** Nouveau : « Mode Noël », un réglage éteint par défaut (groupe « Fêtes »). Allumé, l'accent passe à la canneberge et le second accent au sapin (valeurs fixes en clair et en sombre, lisibles), avec une neige légère et une guirlande fine en haut de la page ; le décor disparaît à l'impression et en contraste renforcé. Éteint, le rendu reste celui de la 1.2.0. Le skin passe au contrat 4 (cœur 0.44.0 ou plus). Aucune image ajoutée. Limites : les ombres portées et les boutons du module boutique gardent leur couleur d'origine.
+
+**English.** New: "Christmas mode", a setting that is off by default (group "Festive"). When on, the accent turns cranberry and the second accent pine (fixed values for light and dark, readable), with light snow and a thin garland at the top of the page; the decoration disappears in print and high-contrast. When off, the render is the same as 1.2.0. The skin moves to contract 4 (core 0.44.0 or later). No image added. Limits: drop shadows and the shop module buttons keep their original colour.
+
 ## editorial-papier 1.3.0
+
+**Français.** Nouveau : « Mode Noël », un réglage éteint par défaut (groupe « Fêtes »). Allumé, l'accent passe à la canneberge (valeur fixe en clair et en sombre, lisible), avec une neige légère et une guirlande fine en haut de la page ; le décor disparaît à l'impression et en contraste renforcé. Éteint, le rendu reste celui de la 1.2.1. Le skin passe au contrat 4 (cœur 0.44.0 ou plus). Aucune image ajoutée. Limites : les ombres portées et les boutons du module boutique gardent leur couleur d'origine.
+
+**English.** New: "Christmas mode", a setting that is off by default (group "Festive"). When on, the accent turns cranberry (fixed value for light and dark, readable), with light snow and a thin garland at the top of the page; the decoration disappears in print and high-contrast. When off, the render is the same as 1.2.1. The skin moves to contract 4 (core 0.44.0 or later). No image added. Limits: drop shadows and the shop module buttons keep their original colour.
 
 ## curiosa 1.2.0
 
@@ -46,6 +82,10 @@
 **English.** New « Christmas mode » setting (Admin > Appearance > Customize, off by default): crimson banner, gold trim, cranberry and pine accents (separate values for light and dark mode, hues kept apart from "danger" and "ok"), bulbs on the pennants, snow. While off, the render is identical to 1.3.2. Decoration is CSS gradients only, no image, hidden in print and high contrast. Limit: the shop module's button keeps its accent colour.
 
 ## steampunk-victorien 1.3.0
+
+**Français.** Nouveau : « Mode Noël », un réglage éteint par défaut (groupe « Fêtes »). Allumé, l'accent passe à la canneberge (valeur fixe en clair et en sombre, lisible), avec une neige légère et une guirlande fine en haut de la page ; le décor disparaît à l'impression et en contraste renforcé. Éteint, le rendu reste celui de la 1.2.2. Le skin passe au contrat 4 (cœur 0.44.0 ou plus). Aucune image ajoutée. Limites : les ombres portées et les boutons du module boutique gardent leur couleur d'origine.
+
+**English.** New: "Christmas mode", a setting that is off by default (group "Festive"). When on, the accent turns cranberry (fixed value for light and dark, readable), with light snow and a thin garland at the top of the page; the decoration disappears in print and high-contrast. When off, the render is the same as 1.2.2. The skin moves to contract 4 (core 0.44.0 or later). No image added. Limits: drop shadows and the shop module buttons keep their original colour.
 
 ## pirates 1.3.0
 
