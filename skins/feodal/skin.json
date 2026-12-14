@@ -9,7 +9,7 @@
     "fr": "Un château de pierre claire sous la bannière : parchemin enluminé, fer forgé, écus et fanions, or et bleu royal. Clair, avec un mode sombre « veillée à la torche ».",
     "en": "A pale-stone castle under its banner: illuminated parchment, wrought iron, shields and pennants, gold and royal blue. Light, with a dark \"torchlit evening\" mode."
   },
-  "version": "1.3.2",
+  "version": "1.4.0",
   "minCore": "0.44.0",
   "author": {
     "name": "Équipe Curiosa"
@@ -708,6 +708,29 @@
                 "min": 1.5
               }
             ]
+          }
+        ]
+      },
+      {
+        "id": "fete",
+        "label": {
+          "fr": "Fêtes",
+          "en": "Festive"
+        },
+        "controls": [
+          {
+            "id": "noel",
+            "type": "toggle",
+            "featured": false,
+            "label": {
+              "fr": "Mode Noël",
+              "en": "Christmas mode"
+            },
+            "hint": {
+              "fr": "Cramoisi, sapin et or, guirlande et neige.",
+              "en": "Cranberry, pine and gold, garland and snow."
+            },
+            "default": false
           }
         ]
       }
