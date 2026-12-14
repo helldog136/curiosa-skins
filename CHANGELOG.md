@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## tissu 1.3.0
+
+**Français.** Nouveau réglage « Mode Noël » (Admin > Apparence > Personnaliser, éteint par défaut) : rouge canneberge, vert sapin et or, guirlande à ampoules, neige. Éteint, le rendu est identique à la 1.2.2. Canneberge et sapin à valeurs fixes pour chaque mode (contrastes AA contrôlés, y compris sur leurs propres teintes), teintes écartées de « danger » et « ok » ; décor en dégradés CSS, sans image, absent à l'impression et en contraste renforcé. Exige le cœur 0.44.0. Limite : le bouton du module boutique garde sa couleur d'accent.
+
+**English.** New « Christmas mode » setting (Admin > Appearance > Customize, off by default): cranberry red, pine green and gold, bulb garland, snow. While off, the render is identical to 1.2.2. Cranberry and pine use fixed values for each mode (AA contrast checked, including on their own tints), hues kept apart from "danger" and "ok"; decoration is CSS gradients only, no image, hidden in print and high contrast. Needs core 0.44.0. Limit: the shop module's button keeps its accent colour.
+
 ## steampunk-victorien 1.2.2
 
 **Français.** Correction : sur une page courte (par exemple « La boutique est fermée »), l'en-tête s'étirait sur presque toute la hauteur de l'écran. La grille de la page avait trois rangées alors que le cœur en place quatre (bandeau, en-tête, contenu, pied) : l'espace libre allait à l'en-tête. L'en-tête garde maintenant sa hauteur, le contenu prend la place restante. Le reste de l'habillage ne change pas.
