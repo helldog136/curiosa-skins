@@ -7,17 +7,17 @@ Catalogue officiel des skins de [Curiosa](https://github.com/helldog136/Curiosa)
 
 | Skin | Version | Modes | Dossier / Folder |
 |---|---|---|---|
-| Brutaliste clair / Light brutalist | 1.3.0 | clair / light | `skins/brutaliste-clair` |
+| Brutaliste clair / Light brutalist | 1.4.0 | clair / light | `skins/brutaliste-clair` |
 | Curiosa / Curiosa | 1.2.0 | clair, sombre / light, dark | `skins/curiosa` |
 | Éditorial papier / Editorial paper | 1.3.0 | clair, sombre / light, dark | `skins/editorial-papier` |
 | Globe-trotter / Globe-trotter | 1.4.0 | clair, sombre / light, dark | `skins/globe-trotter` |
-| Féodal / Feudal | 1.4.0 | clair, sombre / light, dark | `skins/feodal` |
+| Féodal / Feudal | 1.5.0 | clair, sombre / light, dark | `skins/feodal` |
 | Financier | 1.2.0 | clair, sombre / light, dark | `skins/financier` |
-| Pirates / Pirates | 1.3.0 | clair, sombre / light, dark | `skins/pirates` |
+| Pirates / Pirates | 1.4.0 | clair, sombre / light, dark | `skins/pirates` |
 | Nef de braise / Ember nave | 1.3.0 | sombre, clair / dark, light | `skins/nef-de-braise` |
-| Rétro néon / Retro neon | 1.3.0 | sombre / dark | `skins/retro-neon` |
-| Steampunk victorien / Victorian steampunk | 1.3.0 | sombre, clair / dark, light | `skins/steampunk-victorien` |
-| Tissu / Fabric | 1.3.0 | clair, sombre / light, dark | `skins/tissu` |
+| Rétro néon / Retro neon | 1.4.0 | sombre / dark | `skins/retro-neon` |
+| Steampunk victorien / Victorian steampunk | 1.4.0 | sombre, clair / dark, light | `skins/steampunk-victorien` |
+| Tissu / Fabric | 1.4.0 | clair, sombre / light, dark | `skins/tissu` |
 | Verre et dégradés doux / Soft glass | 1.3.0 | clair, sombre / light, dark | `skins/verre-doux` |
 
 Les versions 1.1.x habillent la recherche dans le site (pièces `search` et `mark`, champ et mot mis en valeur) et demandent le cœur 0.6.3 ou plus. La 1.1.1 corrige la mise en page des en-têtes à petite largeur (en-têtes sobre, à deux rangées et classique) et les cibles tactiles de 44 px.

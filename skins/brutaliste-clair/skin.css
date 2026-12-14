@@ -257,3 +257,9 @@
 @media print, (prefers-contrast: more) {
   [data-skin-region="shell"]::after { display: none; }
 }
+
+/* En-tête « centré » (Apparence > Agencement de l'en-tête) : marque, menu et outils empilés et centrés, comme dans les autres skins. */
+[data-skin-region="header"][data-header-layout="centered"] { display: flex; flex-direction: column; align-items: center; text-align: center; }
+[data-skin-region="header"][data-header-layout="centered"] [data-skin-region="nav"] [data-skin-part="nav-list"] { justify-content: center; }
+[data-skin-region="header"][data-header-layout="centered"] [data-skin-region="tools"] { align-self: stretch; justify-content: center; }
+[data-skin-region="header"][data-header-layout="centered"] [data-skin-part="lang-switcher"] { margin-left: 0; }
