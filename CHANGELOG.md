@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## globe-trotter 1.3.0
+
+**Français.** Nouveau : « Mode Noël », un réglage éteint par défaut (groupe « Fêtes »). Allumé, l'accent passe à la canneberge et le soleil à l'or (valeurs fixes en clair et en sombre, lisibles), avec une neige légère et une guirlande fine en haut de la page ; le décor disparaît à l'impression et en contraste renforcé. Éteint, le rendu reste celui de la 1.2.0, vos couleurs choisies comprises. Aucune image ajoutée. Limites : les ombres portées, la lueur du ciel et les boutons du module boutique gardent leur couleur d'origine.
+
+**English.** New: "Christmas mode", a setting that is off by default (group "Festive"). When on, the accent turns cranberry and the sun gold (fixed values for light and dark, readable), with light snow and a thin garland at the top of the page; the decoration disappears in print and high-contrast. When off, the render is the same as 1.2.0, including your chosen colours. No image added. Limits: drop shadows, the sky glow and the shop module buttons keep their original colour.
+
 ## steampunk-victorien 1.2.2
 
 **Français.** Correction : sur une page courte (par exemple « La boutique est fermée »), l'en-tête s'étirait sur presque toute la hauteur de l'écran. La grille de la page avait trois rangées alors que le cœur en place quatre (bandeau, en-tête, contenu, pied) : l'espace libre allait à l'en-tête. L'en-tête garde maintenant sa hauteur, le contenu prend la place restante. Le reste de l'habillage ne change pas.
