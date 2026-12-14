@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## tissu 1.4.0
+
+**Français.** Correctif : l'en-tête « centré » (Apparence > Agencement de l'en-tête) est maintenant respecté : marque, menu et outils s'empilent et se centrent, comme dans les autres skins ; le petit emblème ajouté à côté du logo du site est retiré ; le logo du site s'affiche seul. Aucun texte, lien ni bouton n'est ajouté ou retiré ; aucune nouvelle image.
+
+**English.** Fix: the "centred" header (Appearance > Header layout) is now honoured: brand, menu and tools stack and centre, like in the other skins; the small emblem added next to the site logo is removed; the site logo shows on its own. No text, link or button is added or removed; no new image.
+
 ## brutaliste-clair 1.3.0
 
 **Français.** Nouveau : « Mode Noël », un réglage éteint par défaut (groupe « Fêtes »). Allumé, l'accent passe à la canneberge et le second accent au sapin (valeurs fixes en clair et en sombre, lisibles), avec une neige légère et une guirlande fine en haut de la page ; le décor disparaît à l'impression et en contraste renforcé. Éteint, le rendu reste celui de la 1.2.0. Le skin passe au contrat 4 (cœur 0.44.0 ou plus). Aucune image ajoutée. Limites : les ombres portées et les boutons du module boutique gardent leur couleur d'origine.
