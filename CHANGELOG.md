@@ -2,8 +2,33 @@
 
 ## tissu 1.3.0
 
-- FR : nouveau réglage « Mode Noël » (Admin > Apparence > Personnaliser, éteint par défaut) : rouge, vert et or, guirlande à ampoules, neige. Éteint, le rendu est identique à la 1.2.1. Couleurs dérivées des couleurs d'état du mode actif (contrastes AA conservés) ; décor en dégradés CSS, aucune image. Exige le cœur 0.44.0.
-- EN: new « Christmas mode » setting (Admin > Appearance > Customize, off by default): red, green and gold, bulb garland, snow. While off, the render is identical to 1.2.1. Colours derive from the active mode's state colours (AA contrast kept); decoration is CSS gradients only, no image. Needs core 0.44.0.
+**Français.** Nouveau réglage « Mode Noël » (Admin > Apparence > Personnaliser, éteint par défaut) : rouge canneberge, vert sapin et or, guirlande à ampoules, neige. Éteint, le rendu est identique à la 1.2.2. Couleurs dérivées des couleurs du mode actif (contrastes AA conservés), teintes écartées de « danger » et « ok » ; décor en dégradés CSS, sans image, absent à l'impression et en contraste renforcé. Exige le cœur 0.44.0. Limite : le bouton du module boutique garde sa couleur d'accent.
+
+**English.** New « Christmas mode » setting (Admin > Appearance > Customize, off by default): cranberry red, pine green and gold, bulb garland, snow. While off, the render is identical to 1.2.2. Colours derive from the active mode's colours (AA contrast kept), hues kept apart from "danger" and "ok"; decoration is CSS gradients only, no image, hidden in print and high contrast. Needs core 0.44.0. Limit: the shop module's button keeps its accent colour.
+
+## steampunk-victorien 1.2.2
+
+**Français.** Correction : sur une page courte (par exemple « La boutique est fermée »), l'en-tête s'étirait sur presque toute la hauteur de l'écran. La grille de la page avait trois rangées alors que le cœur en place quatre (bandeau, en-tête, contenu, pied) : l'espace libre allait à l'en-tête. L'en-tête garde maintenant sa hauteur, le contenu prend la place restante. Le reste de l'habillage ne change pas.
+
+**English.** Fix: on a short page (for example "The shop is closed"), the header stretched over almost the whole screen height. The page grid had three rows while the core places four zones (banner, header, content, footer), so the free space went to the header. The header now keeps its height and the content takes the remaining room. The rest of the look does not change.
+
+## pirates 1.2.2
+
+**Français.** Correction : sur une page courte (par exemple « La boutique est fermée »), l'en-tête s'étirait sur presque toute la hauteur de l'écran. La grille de la page avait trois rangées alors que le cœur en place quatre (bandeau, en-tête, contenu, pied) : l'espace libre allait à l'en-tête. L'en-tête garde maintenant sa hauteur, le contenu prend la place restante. Le reste de l'habillage ne change pas.
+
+**English.** Fix: on a short page (for example "The shop is closed"), the header stretched over almost the whole screen height. The page grid had three rows while the core places four zones (banner, header, content, footer), so the free space went to the header. The header now keeps its height and the content takes the remaining room. The rest of the look does not change.
+
+## feodal 1.3.2
+
+**Français.** Correction : sur une page courte (par exemple « La boutique est fermée »), l'en-tête s'étirait sur presque toute la hauteur de l'écran. La grille de la page avait trois rangées alors que le cœur en place quatre (bandeau, en-tête, contenu, pied) : l'espace libre allait à l'en-tête. L'en-tête garde maintenant sa hauteur, le contenu prend la place restante. Le reste de l'habillage ne change pas.
+
+**English.** Fix: on a short page (for example "The shop is closed"), the header stretched over almost the whole screen height. The page grid had three rows while the core places four zones (banner, header, content, footer), so the free space went to the header. The header now keeps its height and the content takes the remaining room. The rest of the look does not change.
+
+## tissu 1.2.2
+
+**Français.** Correction : sur une page courte (par exemple « La boutique est fermée »), l'en-tête s'étirait sur presque toute la hauteur de l'écran. La grille de la page avait trois rangées alors que le cœur en place quatre (bandeau, en-tête, contenu, pied) : l'espace libre allait à l'en-tête. L'en-tête garde maintenant sa hauteur, le contenu prend la place restante. Le reste de l'habillage ne change pas.
+
+**English.** Fix: on a short page (for example "The shop is closed"), the header stretched over almost the whole screen height. The page grid had three rows while the core places four zones (banner, header, content, footer), so the free space went to the header. The header now keeps its height and the content takes the remaining room. The rest of the look does not change.
 
 ## nef-de-braise 1.2.1
 
