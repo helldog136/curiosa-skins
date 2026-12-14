@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## nef-de-braise 1.4.0
+
+**Français.** Correctif : le petit emblème ajouté à côté du logo du site est retiré ; le logo du site s'affiche seul. Aucun texte, lien ni bouton n'est ajouté, retiré ou déplacé ; aucune nouvelle image.
+
+**English.** Fix: the small emblem added next to the site logo is removed; the site logo shows on its own. No text, link or button is added, removed or moved; no new image.
+
 ## brutaliste-clair 1.3.0
 
 ## retro-neon 1.3.0

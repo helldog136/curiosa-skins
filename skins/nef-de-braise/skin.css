@@ -114,18 +114,10 @@
   text-decoration: none;
   text-shadow: 0 0 20px color-mix(in srgb, var(--v-accent) 42%, transparent);
 }
-[data-skin-part="brand"]::before {
-  content: "";
-  flex: none;
-  width: 2rem;
-  height: 2rem;
-  background: url(skin:images/rosace.svg) center / contain no-repeat;
-}
 [data-skin-part="brand"] img { max-height: 2.75rem; width: auto; }
 [data-skin-part="brand"]:hover { color: var(--v-accent); }
 @media (min-width: 40rem) {
   [data-skin-part="brand"] { font-size: var(--sk-text-2xl); }
-  [data-skin-part="brand"]::before { width: 2.5rem; height: 2.5rem; }
   [data-skin-region="header"] { padding-block: 0.75rem 2.2rem; }
 }
 
