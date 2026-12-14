@@ -2,9 +2,63 @@
 
 ## brutaliste-clair 1.3.0
 
+## retro-neon 1.3.0
+
+## editorial-papier 1.3.0
+
+## curiosa 1.2.0
+
+**Français.** Nouveau : « Mode Noël », un réglage éteint par défaut (groupe « Fêtes »). Allumé, l'accent passe à la canneberge (valeur fixe en clair et en sombre, lisible), avec une neige légère et une guirlande fine en haut de la page ; le décor disparaît à l'impression et en contraste renforcé. Éteint, le rendu reste celui de la 1.1.1. Le skin passe au contrat 4 (cœur 0.44.0 ou plus). Aucune image ajoutée. Limites : les ombres portées et les boutons du module boutique gardent leur couleur d'origine.
+
+**English.** New: "Christmas mode", a setting that is off by default (group "Festive"). When on, the accent turns cranberry (fixed value for light and dark, readable), with light snow and a thin garland at the top of the page; the decoration disappears in print and high-contrast. When off, the render is the same as 1.1.1. The skin moves to contract 4 (core 0.44.0 or later). No image added. Limits: drop shadows and the shop module buttons keep their original colour.
+
+## nef-de-braise 1.3.0
+
+**Français.** Nouveau : « Mode Noël », un réglage éteint par défaut (groupe « Fêtes »). Allumé, l'accent passe à la canneberge (valeur fixe en clair et en sombre, lisible), avec une neige légère et une guirlande fine en haut de la page ; le décor disparaît à l'impression et en contraste renforcé. Éteint, le rendu reste celui de la 1.2.1. Le skin passe au contrat 4 (cœur 0.44.0 ou plus). Aucune image ajoutée. Limites : les ombres portées et les boutons du module boutique gardent leur couleur d'origine.
+
+**English.** New: "Christmas mode", a setting that is off by default (group "Festive"). When on, the accent turns cranberry (fixed value for light and dark, readable), with light snow and a thin garland at the top of the page; the decoration disappears in print and high-contrast. When off, the render is the same as 1.2.1. The skin moves to contract 4 (core 0.44.0 or later). No image added. Limits: drop shadows and the shop module buttons keep their original colour.
+
+
+## verre-doux 1.3.0
+
 **Français.** Nouveau : « Mode Noël », un réglage éteint par défaut (groupe « Fêtes »). Allumé, l'accent passe à la canneberge et le second accent au sapin (valeurs fixes en clair et en sombre, lisibles), avec une neige légère et une guirlande fine en haut de la page ; le décor disparaît à l'impression et en contraste renforcé. Éteint, le rendu reste celui de la 1.2.0. Le skin passe au contrat 4 (cœur 0.44.0 ou plus). Aucune image ajoutée. Limites : les ombres portées et les boutons du module boutique gardent leur couleur d'origine.
 
 **English.** New: "Christmas mode", a setting that is off by default (group "Festive"). When on, the accent turns cranberry and the second accent pine (fixed values for light and dark, readable), with light snow and a thin garland at the top of the page; the decoration disappears in print and high-contrast. When off, the render is the same as 1.2.0. The skin moves to contract 4 (core 0.44.0 or later). No image added. Limits: drop shadows and the shop module buttons keep their original colour.
+
+
+
+## globe-trotter 1.3.0
+
+**Français.** Nouveau : « Mode Noël », un réglage éteint par défaut (groupe « Fêtes »). Allumé, l’accent passe à la canneberge (valeur fixe en clair et en sombre, lisible) et le soleil reste doré, avec une neige légère et une guirlande fine en haut de la page ; le décor disparaît à l'impression et en contraste renforcé. Éteint, le rendu reste celui de la 1.2.0, vos couleurs choisies comprises. Aucune image ajoutée. Limites : les ombres portées, la lueur du ciel et les boutons du module boutique gardent leur couleur d'origine.
+
+**English.** New: "Christmas mode", a setting that is off by default (group "Festive"). When on, the accent turns cranberry (fixed value for light and dark, readable) and the sun stays gold, with light snow and a thin garland at the top of the page; the decoration disappears in print and high-contrast. When off, the render is the same as 1.2.0, including your chosen colours. No image added. Limits: drop shadows, the sky glow and the shop module buttons keep their original colour.
+
+## feodal 1.4.0
+
+**Français.** Nouveau réglage « Mode Noël » (Admin > Apparence > Personnaliser, éteint par défaut) : bannière cramoisie, filet or, accents canneberge et sapin (valeurs propres au mode clair et au mode sombre, teintes écartées de « danger » et « ok »), ampoules sur les fanions, neige. Éteint, le rendu est identique à la 1.3.2. Décor en dégradés CSS, sans image, absent à l'impression et en contraste renforcé. Limite : le bouton du module boutique garde sa couleur d'accent.
+
+**English.** New « Christmas mode » setting (Admin > Appearance > Customize, off by default): crimson banner, gold trim, cranberry and pine accents (separate values for light and dark mode, hues kept apart from "danger" and "ok"), bulbs on the pennants, snow. While off, the render is identical to 1.3.2. Decoration is CSS gradients only, no image, hidden in print and high contrast. Limit: the shop module's button keeps its accent colour.
+
+## steampunk-victorien 1.3.0
+
+## pirates 1.3.0
+
+**Français.** Nouveau : « Mode Noël », un réglage éteint par défaut (groupe « Fêtes »). Allumé, l'accent passe à la canneberge (valeur fixe en clair et en sombre, lisible), avec une neige légère et une guirlande fine en haut de la page ; le décor disparaît à l'impression et en contraste renforcé. Éteint, le rendu reste celui de la 1.2.2. Le skin passe au contrat 4 (cœur 0.44.0 ou plus). Aucune image ajoutée. Limites : les ombres portées et les boutons du module boutique gardent leur couleur d'origine.
+
+**English.** New: "Christmas mode", a setting that is off by default (group "Festive"). When on, the accent turns cranberry (fixed value for light and dark, readable), with light snow and a thin garland at the top of the page; the decoration disappears in print and high-contrast. When off, the render is the same as 1.2.2. The skin moves to contract 4 (core 0.44.0 or later). No image added. Limits: drop shadows and the shop module buttons keep their original colour.
+
+
+## financier 1.2.0
+
+**Français.** Nouveau : « Mode Noël », un réglage éteint par défaut (groupe « Fêtes »). Allumé, l'accent passe à la canneberge et le surligneur au sapin (valeurs fixes en clair et en sombre, lisibles), avec une neige légère et une guirlande fine en haut de l'en-tête ; le décor disparaît à l'impression et en contraste renforcé. Éteint, le rendu est quasi identique à celui de la 1.1.0 (écart ≤ 3/255), vos couleurs choisies comprises. Aucune image ajoutée. Limites : les ombres portées et la lueur douce sous l’en-tête gardent leur couleur d’origine ; les boutons du module boutique suivent l’accent du cœur.
+
+**English.** New: "Christmas mode", a setting that is off by default (group "Festive"). When on, the accent turns cranberry and the highlighter pine (fixed values for light and dark, readable), with light snow and a thin garland at the top of the header; the decoration disappears in print and high-contrast. When off, the render is nearly identical to 1.1.0 (difference ≤ 3/255), including your chosen colours. No image added. Limits: drop shadows and the soft glow under the header keep their original colour; the shop module buttons follow the core accent.
+
+## tissu 1.3.0
+
+**Français.** Nouveau réglage « Mode Noël » (Admin > Apparence > Personnaliser, éteint par défaut) : rouge canneberge, vert sapin et or, guirlande à ampoules, neige. Éteint, le rendu est identique à la 1.2.2. Canneberge et sapin à valeurs fixes pour chaque mode (contrastes AA contrôlés, y compris sur leurs propres teintes), teintes écartées de « danger » et « ok » ; décor en dégradés CSS, sans image, absent à l'impression et en contraste renforcé. Exige le cœur 0.44.0. Limite : le bouton du module boutique garde sa couleur d'accent.
+
+**English.** New « Christmas mode » setting (Admin > Appearance > Customize, off by default): cranberry red, pine green and gold, bulb garland, snow. While off, the render is identical to 1.2.2. Cranberry and pine use fixed values for each mode (AA contrast checked, including on their own tints), hues kept apart from "danger" and "ok"; decoration is CSS gradients only, no image, hidden in print and high contrast. Needs core 0.44.0. Limit: the shop module's button keeps its accent colour.
 
 ## steampunk-victorien 1.2.2
 
