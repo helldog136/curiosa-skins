@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## feodal 1.4.0
+
+**Français.** Nouveau réglage « Mode Noël » (Admin > Apparence > Personnaliser, éteint par défaut) : bannière cramoisie, filet or, accents canneberge et sapin (valeurs propres au mode clair et au mode sombre, teintes écartées de « danger » et « ok »), ampoules sur les fanions, neige. Éteint, le rendu est identique à la 1.3.2. Décor en dégradés CSS, sans image, absent à l'impression et en contraste renforcé. Limite : le bouton du module boutique garde sa couleur d'accent.
+
+**English.** New « Christmas mode » setting (Admin > Appearance > Customize, off by default): crimson banner, gold trim, cranberry and pine accents (separate values for light and dark mode, hues kept apart from "danger" and "ok"), bulbs on the pennants, snow. While off, the render is identical to 1.3.2. Decoration is CSS gradients only, no image, hidden in print and high contrast. Limit: the shop module's button keeps its accent colour.
+
 ## steampunk-victorien 1.3.0
 
 ## pirates 1.3.0
