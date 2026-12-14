@@ -1,5 +1,5 @@
 {
-  "skinContract": 1,
+  "skinContract": 4,
   "id": "tissu",
   "name": {
     "fr": "Tissu",
@@ -9,8 +9,8 @@
     "fr": "L'atelier de couture : vichy, lin et feutrine, étiquettes cousues, points de croix, boutons et tricot. Clair, avec un mode sombre « feutrine nocturne ».",
     "en": "The sewing studio: gingham, linen and felt, sewn labels, cross-stitch, buttons and knitting. Light, with a dark \"night felt\" mode."
   },
-  "version": "1.2.1",
-  "minCore": "0.6.3",
+  "version": "1.3.0",
+  "minCore": "0.44.0",
   "author": {
     "name": "Équipe Curiosa"
   },
@@ -196,5 +196,33 @@
   ],
   "supports": {
     "reducedMotion": true
+  },
+  "customize": {
+    "version": 1,
+    "groups": [
+      {
+        "id": "fete",
+        "label": {
+          "fr": "Fêtes",
+          "en": "Festive"
+        },
+        "controls": [
+          {
+            "id": "noel",
+            "type": "toggle",
+            "featured": true,
+            "label": {
+              "fr": "Mode Noël",
+              "en": "Christmas mode"
+            },
+            "hint": {
+              "fr": "Rouge, vert et or, guirlande et neige.",
+              "en": "Red, green and gold, garland and snow."
+            },
+            "default": false
+          }
+        ]
+      }
+    ]
   }
 }

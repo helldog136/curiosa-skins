@@ -1,5 +1,10 @@
 # Journal des changements / Changelog
 
+## tissu 1.3.0
+
+- FR : nouveau réglage « Mode Noël » (Admin > Apparence > Personnaliser, éteint par défaut) : rouge, vert et or, guirlande à ampoules, neige. Éteint, le rendu est identique à la 1.2.1. Couleurs dérivées des couleurs d'état du mode actif (contrastes AA conservés) ; décor en dégradés CSS, aucune image. Exige le cœur 0.44.0.
+- EN: new « Christmas mode » setting (Admin > Appearance > Customize, off by default): red, green and gold, bulb garland, snow. While off, the render is identical to 1.2.1. Colours derive from the active mode's state colours (AA contrast kept); decoration is CSS gradients only, no image. Needs core 0.44.0.
+
 ## nef-de-braise 1.2.1
 
 **Français.** Texte seul : le journal de la 1.2.0 annonçait un séparateur à flamme sur les cartes de carrousel ; le module ne le dessine pas (seul le filet sous les titres apparaît). Le reste (dalle d'obsidienne cerclée d'or, titres en capitales gravées) est bien rendu. L'habillage ne change pas.
