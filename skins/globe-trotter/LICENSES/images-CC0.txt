@@ -1,4 +1,4 @@
-Les images du dossier images/ (boussole, camo, courbes, dechirure, fougere, herbes, oiseaux, papier, relief-s, relief, traces, trait)
+Les images du dossier images/ (camo, courbes, dechirure, fougere, herbes, oiseaux, papier, relief-s, relief, traces, trait)
 sont des dessins écrits par programme pour ce skin (graine fixe, bruit cohérent, tracés irréguliers construits dès le départ), sans élément tiers :
 aucune marque, aucun logo, aucune œuvre existante. Elles sont dédiées au domaine public (CC0 1.0 Universal) : https://creativecommons.org/publicdomain/zero/1.0/
 

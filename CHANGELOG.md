@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## globe-trotter 1.4.0
+
+**Français.** Correctif : le petit emblème ajouté à côté du logo du site est retiré ; le logo du site s'affiche seul ; l'image devenue inutile est retirée du skin. Aucun texte, lien ni bouton n'est ajouté, retiré ou déplacé ; aucune nouvelle image.
+
+**English.** Fix: the small emblem added next to the site logo is removed; the site logo shows on its own; the image that is no longer used is removed from the skin. No text, link or button is added, removed or moved; no new image.
+
 ## retro-neon 1.4.0
 
 **Français.** Correctif : l'en-tête « centré » (Apparence > Agencement de l'en-tête) est maintenant respecté : marque, menu et outils s'empilent et se centrent, comme dans les autres skins (sur téléphone ; la colonne latérale du grand écran reste inchangée). Aucun texte, lien ni bouton n'est ajouté ou retiré ; aucune nouvelle image.
