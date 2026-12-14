@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## tissu 1.2.2
+
+**Français.** Correction : sur une page courte (par exemple « La boutique est fermée »), l'en-tête s'étirait sur presque toute la hauteur de l'écran. La grille de la page avait trois rangées alors que le cœur en place quatre (bandeau, en-tête, contenu, pied) : l'espace libre allait à l'en-tête. L'en-tête garde maintenant sa hauteur, le contenu prend la place restante. Le reste de l'habillage ne change pas.
+
+**English.** Fix: on a short page (for example "The shop is closed"), the header stretched over almost the whole screen height. The page grid had three rows while the core places four zones (banner, header, content, footer), so the free space went to the header. The header now keeps its height and the content takes the remaining room. The rest of the look does not change.
+
 ## nef-de-braise 1.2.1
 
 **Français.** Texte seul : le journal de la 1.2.0 annonçait un séparateur à flamme sur les cartes de carrousel ; le module ne le dessine pas (seul le filet sous les titres apparaît). Le reste (dalle d'obsidienne cerclée d'or, titres en capitales gravées) est bien rendu. L'habillage ne change pas.
