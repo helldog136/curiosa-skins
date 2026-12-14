@@ -2,9 +2,9 @@
 
 ## brutaliste-clair 1.4.0
 
-**Français.** Correctif : l'en-tête « centré » (Apparence > Agencement de l'en-tête) est maintenant respecté : marque, menu et outils s'empilent et se centrent, comme dans les autres skins. Aucun texte, lien ni bouton n'est ajouté, retiré ou déplacé ; aucune nouvelle image.
+**Français.** Correctif : l'en-tête « centré » (Apparence > Agencement de l'en-tête) est maintenant respecté : marque, menu et outils s'empilent et se centrent, comme dans les autres skins. Aucun texte, lien ni bouton n'est ajouté ou retiré ; aucune nouvelle image.
 
-**English.** Fix: the "centred" header (Appearance > Header layout) is now honoured: brand, menu and tools stack and centre, like in the other skins. No text, link or button is added, removed or moved; no new image.
+**English.** Fix: the "centred" header (Appearance > Header layout) is now honoured: brand, menu and tools stack and centre, like in the other skins. No text, link or button is added or removed; no new image.
 
 ## brutaliste-clair 1.3.0
 
