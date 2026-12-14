@@ -744,10 +744,10 @@
    Les règles de couleur sont générées à partir de celles ci-dessus : mêmes sélecteurs, mêmes propriétés. Décor en dégradés CSS : aucune image, aucune licence à déclarer. */
 [data-skin-region="shell"] { --sk-noel-a: #8f1c5c; --sk-noel-b: #1a5f4d; --sk-noel-c: #fffaf2; --sk-noel-d: #fffaf2; }
 @media (prefers-color-scheme: dark) {
-  [data-skin-region="shell"] { --sk-noel-a: #ffb3c4; --sk-noel-b: #6fd6b8; --sk-noel-c: #2a1a10; --sk-noel-d: #fffaf2; }
+  [data-skin-region="shell"] { --sk-noel-a: #ffb3c4; --sk-noel-b: #6fd6b8; --sk-noel-c: #2a1a10; --sk-noel-d: #2a1a10; }
 }
 [data-mode="light"] [data-skin-region="shell"] { --sk-noel-a: #8f1c5c; --sk-noel-b: #1a5f4d; --sk-noel-c: #fffaf2; --sk-noel-d: #fffaf2; }
-[data-mode="dark"] [data-skin-region="shell"] { --sk-noel-a: #ffb3c4; --sk-noel-b: #6fd6b8; --sk-noel-c: #2a1a10; --sk-noel-d: #fffaf2; }
+[data-mode="dark"] [data-skin-region="shell"] { --sk-noel-a: #ffb3c4; --sk-noel-b: #6fd6b8; --sk-noel-c: #2a1a10; --sk-noel-d: #2a1a10; }
 [data-skin-part="brand"] { color: color-mix(in srgb, var(--sk-noel-c) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent-fg)); background-color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); outline: 2px dashed color-mix(in srgb, color-mix(in srgb, var(--sk-noel-c) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent-fg)) 72%, transparent); }
 [data-skin-part="menu-toggle"] { background-color: color-mix(in srgb, var(--sk-noel-b) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent2)); color: color-mix(in srgb, var(--sk-noel-d) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent2-fg)); outline: 2px dashed color-mix(in srgb, color-mix(in srgb, var(--sk-noel-d) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent2-fg)) 72%, transparent); }
 [data-skin-part="nav-link"]:hover { background-color: color-mix(in srgb, color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)) 14%, var(--v-surface)); }
