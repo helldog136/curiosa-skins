@@ -13,9 +13,9 @@
    },
    "repo": "https://github.com/helldog136/curiosa-skins",
    "subdir": "skins/brutaliste-clair",
-   "ref": "brutaliste-clair/v1.2.0",
-   "version": "1.2.0",
-   "skinContract": 1,
+   "ref": "brutaliste-clair/v1.3.0",
+   "version": "1.3.0",
+   "skinContract": 4,
    "author": "Équipe Curiosa",
    "icon": "🟨",
    "tags": [
@@ -27,7 +27,7 @@
     "light"
    ],
    "requires": {
-    "core": "0.6.3"
+    "core": "0.44.0"
    },
    "preview": "skins/brutaliste-clair/previews/home-1280.webp"
   },
@@ -43,9 +43,9 @@
    },
    "repo": "https://github.com/helldog136/curiosa-skins",
    "subdir": "skins/curiosa",
-   "ref": "curiosa/v1.1.1",
-   "version": "1.1.1",
-   "skinContract": 1,
+   "ref": "curiosa/v1.2.0",
+   "version": "1.2.0",
+   "skinContract": 4,
    "author": "Équipe Curiosa",
    "icon": "🧱",
    "tags": [
@@ -59,7 +59,7 @@
     "dark"
    ],
    "requires": {
-    "core": "0.6.3"
+    "core": "0.44.0"
    },
    "preview": "skins/curiosa/previews/home-light.webp"
   },
@@ -75,9 +75,9 @@
    },
    "repo": "https://github.com/helldog136/curiosa-skins",
    "subdir": "skins/editorial-papier",
-   "ref": "editorial-papier/v1.2.1",
-   "version": "1.2.1",
-   "skinContract": 1,
+   "ref": "editorial-papier/v1.3.0",
+   "version": "1.3.0",
+   "skinContract": 4,
    "author": "Équipe Curiosa",
    "icon": "📰",
    "tags": [
@@ -92,7 +92,7 @@
     "dark"
    ],
    "requires": {
-    "core": "0.6.3"
+    "core": "0.44.0"
    },
    "preview": "skins/editorial-papier/previews/accueil-clair.webp"
   },
@@ -108,8 +108,8 @@
    },
    "repo": "https://github.com/helldog136/curiosa-skins",
    "subdir": "skins/feodal",
-   "ref": "feodal/v1.3.2",
-   "version": "1.3.2",
+   "ref": "feodal/v1.4.0",
+   "version": "1.4.0",
    "skinContract": 4,
    "author": "Équipe Curiosa",
    "icon": "🏰",
@@ -142,9 +142,9 @@
    },
    "repo": "https://github.com/helldog136/curiosa-skins",
    "subdir": "skins/nef-de-braise",
-   "ref": "nef-de-braise/v1.2.1",
-   "version": "1.2.1",
-   "skinContract": 1,
+   "ref": "nef-de-braise/v1.3.0",
+   "version": "1.3.0",
+   "skinContract": 4,
    "author": "Équipe Curiosa",
    "icon": "🔥",
    "tags": [
@@ -158,7 +158,7 @@
     "light"
    ],
    "requires": {
-    "core": "0.6.3"
+    "core": "0.44.0"
    },
    "preview": "skins/nef-de-braise/previews/accueil-sombre.webp"
   },
@@ -174,9 +174,9 @@
    },
    "repo": "https://github.com/helldog136/curiosa-skins",
    "subdir": "skins/pirates",
-   "ref": "pirates/v1.2.2",
-   "version": "1.2.2",
-   "skinContract": 1,
+   "ref": "pirates/v1.3.0",
+   "version": "1.3.0",
+   "skinContract": 4,
    "author": "Équipe Curiosa",
    "icon": "🏴‍☠️",
    "tags": [
@@ -192,7 +192,7 @@
     "dark"
    ],
    "requires": {
-    "core": "0.6.3"
+    "core": "0.44.0"
    },
    "preview": "skins/pirates/previews/accueil-clair.webp"
   },
@@ -208,9 +208,9 @@
    },
    "repo": "https://github.com/helldog136/curiosa-skins",
    "subdir": "skins/retro-neon",
-   "ref": "retro-neon/v1.2.0",
-   "version": "1.2.0",
-   "skinContract": 1,
+   "ref": "retro-neon/v1.3.0",
+   "version": "1.3.0",
+   "skinContract": 4,
    "author": "Équipe Curiosa",
    "icon": "🕹️",
    "tags": [
@@ -223,7 +223,7 @@
     "dark"
    ],
    "requires": {
-    "core": "0.6.3"
+    "core": "0.44.0"
    },
    "preview": "skins/retro-neon/previews/home-1280.webp"
   },
@@ -239,9 +239,9 @@
    },
    "repo": "https://github.com/helldog136/curiosa-skins",
    "subdir": "skins/steampunk-victorien",
-   "ref": "steampunk-victorien/v1.2.2",
-   "version": "1.2.2",
-   "skinContract": 1,
+   "ref": "steampunk-victorien/v1.3.0",
+   "version": "1.3.0",
+   "skinContract": 4,
    "author": "Équipe Curiosa",
    "icon": "⚙️",
    "tags": [
@@ -255,7 +255,7 @@
     "light"
    ],
    "requires": {
-    "core": "0.6.3"
+    "core": "0.44.0"
    },
    "preview": "skins/steampunk-victorien/previews/accueil-sombre.webp"
   },
@@ -271,9 +271,9 @@
    },
    "repo": "https://github.com/helldog136/curiosa-skins",
    "subdir": "skins/tissu",
-   "ref": "tissu/v1.2.2",
-   "version": "1.2.2",
-   "skinContract": 1,
+   "ref": "tissu/v1.3.0",
+   "version": "1.3.0",
+   "skinContract": 4,
    "author": "Équipe Curiosa",
    "icon": "🧶",
    "tags": [
@@ -287,7 +287,7 @@
     "dark"
    ],
    "requires": {
-    "core": "0.6.3"
+    "core": "0.44.0"
    },
    "preview": "skins/tissu/previews/accueil-clair.webp"
   },
@@ -303,9 +303,9 @@
    },
    "repo": "https://github.com/helldog136/curiosa-skins",
    "subdir": "skins/verre-doux",
-   "ref": "verre-doux/v1.2.0",
-   "version": "1.2.0",
-   "skinContract": 1,
+   "ref": "verre-doux/v1.3.0",
+   "version": "1.3.0",
+   "skinContract": 4,
    "author": "Équipe Curiosa",
    "icon": "🫧",
    "tags": [
@@ -320,7 +320,7 @@
     "dark"
    ],
    "requires": {
-    "core": "0.6.3"
+    "core": "0.44.0"
    },
    "preview": "skins/verre-doux/previews/accueil-clair.webp"
   },
@@ -336,8 +336,8 @@
    },
    "repo": "https://github.com/helldog136/curiosa-skins",
    "subdir": "skins/globe-trotter",
-   "ref": "globe-trotter/v1.2.0",
-   "version": "1.2.0",
+   "ref": "globe-trotter/v1.3.0",
+   "version": "1.3.0",
    "skinContract": 4,
    "author": "Équipe Curiosa",
    "icon": "🌲",
@@ -367,8 +367,8 @@
    },
    "repo": "https://github.com/helldog136/curiosa-skins",
    "subdir": "skins/financier",
-   "ref": "financier/v1.1.0",
-   "version": "1.1.0",
+   "ref": "financier/v1.2.0",
+   "version": "1.2.0",
    "skinContract": 4,
    "author": "Équipe Curiosa",
    "icon": "📈",
