@@ -109,13 +109,6 @@
   text-decoration: none;
   text-shadow: 2px 2px 0 #000;
 }
-[data-skin-part="brand"]::before {
-  content: "";
-  flex: none;
-  width: 2rem;
-  height: 2rem;
-  background: url(skin:images/boussole.svg) center / contain no-repeat;
-}
 [data-skin-part="brand"] img { max-height: 2.5rem; width: auto; }
 [data-skin-region="nav"] { grid-column: 2; grid-row: 1; }
 [data-skin-part="menu-toggle"] {
@@ -736,3 +729,8 @@
 @media print, (prefers-contrast: more) {
   [data-skin-region="shell"]::after { display: none; }
 }
+
+/* En-tête « centré » (Apparence > Agencement de l'en-tête) : marque, menu et outils empilés et centrés, comme dans les autres skins. */
+[data-skin-region="header"][data-header-layout="centered"] { display: flex; flex-direction: column; align-items: center; text-align: center; }
+[data-skin-region="header"][data-header-layout="centered"] [data-skin-region="nav"] [data-skin-part="nav-list"] { justify-content: center; }
+[data-skin-region="header"][data-header-layout="centered"] [data-skin-region="tools"] { align-self: stretch; justify-content: center; }
