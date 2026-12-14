@@ -10,7 +10,7 @@
 /* ───── La mer et le ciel : un orage chaud au-dessus, du turquoise (ou de l'encre marine) en dessous ───── */
 [data-skin-region="shell"] {
   display: grid;
-  grid-template-rows: auto 1fr auto;
+  grid-template-rows: auto auto 1fr auto;
   min-height: 100vh;
   background-color: var(--v-bg);
   background-image:

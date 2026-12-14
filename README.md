@@ -11,12 +11,12 @@ Catalogue officiel des skins de [Curiosa](https://github.com/helldog136/Curiosa)
 | Curiosa / Curiosa | 1.1.1 | clair, sombre / light, dark | `skins/curiosa` |
 | Éditorial papier / Editorial paper | 1.2.1 | clair, sombre / light, dark | `skins/editorial-papier` |
 | Globe-trotter / Globe-trotter | 1.2.0 | clair, sombre / light, dark | `skins/globe-trotter` |
-| Féodal / Feudal | 1.3.1 | clair, sombre / light, dark | `skins/feodal` |
+| Féodal / Feudal | 1.3.2 | clair, sombre / light, dark | `skins/feodal` |
 | Financier | 1.1.0 | clair, sombre / light, dark | `skins/financier` |
-| Pirates / Pirates | 1.2.1 | clair, sombre / light, dark | `skins/pirates` |
+| Pirates / Pirates | 1.2.2 | clair, sombre / light, dark | `skins/pirates` |
 | Nef de braise / Ember nave | 1.2.1 | sombre, clair / dark, light | `skins/nef-de-braise` |
 | Rétro néon / Retro neon | 1.2.0 | sombre / dark | `skins/retro-neon` |
-| Steampunk victorien / Victorian steampunk | 1.2.1 | sombre, clair / dark, light | `skins/steampunk-victorien` |
+| Steampunk victorien / Victorian steampunk | 1.2.2 | sombre, clair / dark, light | `skins/steampunk-victorien` |
 | Tissu / Fabric | 1.2.2 | clair, sombre / light, dark | `skins/tissu` |
 | Verre et dégradés doux / Soft glass | 1.2.0 | clair, sombre / light, dark | `skins/verre-doux` |
 
