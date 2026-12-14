@@ -1,5 +1,5 @@
 {
-  "skinContract": 1,
+  "skinContract": 4,
   "id": "retro-neon",
   "name": {
     "fr": "Rétro néon",
@@ -9,8 +9,8 @@
     "fr": "Noir profond, néons magenta et cyan, polices pixel, grille et lignes de balayage, menu en colonne à gauche.",
     "en": "Deep black, magenta and cyan neon, pixel fonts, grid and scanlines, menu in a left column."
   },
-  "version": "1.2.0",
-  "minCore": "0.6.3",
+  "version": "1.3.0",
+  "minCore": "0.44.0",
   "author": {
     "name": "Équipe Curiosa"
   },
@@ -120,5 +120,33 @@
   ],
   "supports": {
     "reducedMotion": true
+  },
+  "customize": {
+    "version": 1,
+    "groups": [
+      {
+        "id": "fete",
+        "label": {
+          "fr": "Fêtes",
+          "en": "Festive"
+        },
+        "controls": [
+          {
+            "id": "noel",
+            "type": "toggle",
+            "featured": true,
+            "label": {
+              "fr": "Mode Noël",
+              "en": "Christmas mode"
+            },
+            "hint": {
+              "fr": "Rouge, vert et or, guirlande et neige.",
+              "en": "Red, green and gold, garland and snow."
+            },
+            "default": false
+          }
+        ]
+      }
+    ]
   }
 }
