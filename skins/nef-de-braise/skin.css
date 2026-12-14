@@ -721,7 +721,7 @@
 
 /* ───── Mode Noël (réglage « Mode Noël », éteint par défaut) ─────
    Lu comme --sk-cz-noel (1 allumé, 0 éteint) dans des color-mix() ou en transparence : éteint, chaque couleur redevient EXACTEMENT celle d'avant et les décors sont transparents.
-   Canneberge et sapin : valeurs fixes par mode (clair / sombre), lisibles (AA) et à distance de teinte de « danger » et « ok ». Allumé, la canneberge remplace l'accent et le sapin le second accent.
+   Canneberge (le sapin est défini mais non utilisé) : valeurs fixes par mode (clair / sombre), lisibles (AA) et à distance de teinte de « danger » et « ok ». Allumé, la canneberge remplace l'accent.
    Les règles de couleur sont générées à partir de celles ci-dessus : mêmes sélecteurs, mêmes propriétés. Décor en dégradés CSS : aucune image, aucune licence à déclarer. */
 [data-skin-region="shell"] { --sk-noel-a: #8f1c5c; --sk-noel-b: #1a5f4d; --sk-noel-c: #fffaf2; --sk-noel-d: #fffaf2; }
 @media (prefers-color-scheme: dark) {
