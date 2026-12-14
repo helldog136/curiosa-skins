@@ -9,7 +9,7 @@
     "fr": "La finance en revue de presse : carte de page sur fond uni, titres Didone, surligneur, tuiles de couleurs, bougies et courbes. Crépuscule ambré en sombre.",
     "en": "Finance as a magazine: a page card on a flat backdrop, Didone headings, a highlighter, coloured tiles, candlesticks and curves. An amber dusk in dark."
   },
-  "version": "1.1.0",
+  "version": "1.2.0",
   "minCore": "0.44.0",
   "author": {
     "name": "Équipe Curiosa"
@@ -628,6 +628,28 @@
                 "min": 4.5
               }
             ]
+          }
+        ]
+      },
+      {
+        "id": "fete",
+        "label": {
+          "fr": "Fêtes",
+          "en": "Festive"
+        },
+        "controls": [
+          {
+            "id": "noel",
+            "type": "toggle",
+            "label": {
+              "fr": "Mode Noël",
+              "en": "Christmas mode"
+            },
+            "hint": {
+              "fr": "Accents canneberge et sapin, neige et guirlande légères",
+              "en": "Cranberry and pine accents, light snow and garland"
+            },
+            "default": false
           }
         ]
       }

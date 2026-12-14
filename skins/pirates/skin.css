@@ -673,3 +673,66 @@
 [data-skin-part="blog-cards.card-cta"] { background-color: var(--v-accent); color: var(--v-accent-fg); border: 3px solid var(--v-line); border-radius: var(--sk-radius-card); font-family: var(--sk-font-heading); text-transform: uppercase; letter-spacing: 0.04em; }
 [data-skin-part="blog-cards.card-logo"] { color: var(--v-fg); font-family: var(--sk-font-heading); text-transform: uppercase; letter-spacing: 0.04em; }
 [data-skin-part="blog-cards.card-quote"] { color: var(--v-fg); font-family: var(--v-font); font-style: italic; border: 0; border-left: 6px solid var(--v-line); background-color: transparent; }
+
+/* ───── Mode Noël (réglage « Mode Noël », éteint par défaut) ─────
+   Lu comme --sk-cz-noel (1 allumé, 0 éteint) dans des color-mix() ou en transparence : éteint, chaque couleur redevient EXACTEMENT celle d'avant et les décors sont transparents.
+   Canneberge (le sapin est défini mais non utilisé) : valeurs fixes par mode (clair / sombre), lisibles (AA) et à distance de teinte de « danger » et « ok ». Allumé, la canneberge remplace l'accent.
+   Les règles de couleur sont générées à partir de celles ci-dessus : mêmes sélecteurs, mêmes propriétés. Décor en dégradés CSS : aucune image, aucune licence à déclarer. */
+[data-skin-region="shell"], [data-skin-region="tray"], [data-skin-region="backdrop"], [data-skin-part="skip-link"] { --sk-noel-a: #8f1c5c; --sk-noel-b: #1a5f4d; --sk-noel-c: #fffaf2; --sk-noel-d: #fffaf2; }
+@media (prefers-color-scheme: dark) {
+  [data-skin-region="shell"], [data-skin-region="tray"], [data-skin-region="backdrop"], [data-skin-part="skip-link"] { --sk-noel-a: #ffb3c4; --sk-noel-b: #6fd6b8; --sk-noel-c: #2a1a10; --sk-noel-d: #2a1a10; }
+}
+[data-mode="light"] [data-skin-region="shell"], [data-mode="light"] [data-skin-region="tray"], [data-mode="light"] [data-skin-region="backdrop"], [data-mode="light"] [data-skin-part="skip-link"] { --sk-noel-a: #8f1c5c; --sk-noel-b: #1a5f4d; --sk-noel-c: #fffaf2; --sk-noel-d: #fffaf2; }
+[data-mode="dark"] [data-skin-region="shell"], [data-mode="dark"] [data-skin-region="tray"], [data-mode="dark"] [data-skin-region="backdrop"], [data-mode="dark"] [data-skin-part="skip-link"] { --sk-noel-a: #ffb3c4; --sk-noel-b: #6fd6b8; --sk-noel-c: #2a1a10; --sk-noel-d: #2a1a10; }
+[data-skin-region="shell"] { background-image: linear-gradient(180deg, color-mix(in srgb, color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)) 38%, transparent) 0, transparent 26rem),
+    linear-gradient(180deg, transparent 40%, color-mix(in srgb, #00141a 34%, transparent) 100%); }
+[data-skin-part="heading"][data-level="1"] { color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); }
+[data-skin-part="heading"][data-level="2"] { color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); }
+[data-skin-part="heading"] a:hover { color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); }
+[data-skin-part="eyebrow"] { color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); }
+[data-skin-part="prose"] > p:nth-of-type(1)::first-letter { color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); }
+[data-skin-part="panel"][data-kind="cta"] [data-skin-part="prose"] > p:nth-of-type(1)::first-letter { color: color-mix(in srgb, var(--sk-noel-c) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent-fg)); }
+[data-skin-part="prose"] li::marker { color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); }
+[data-skin-part="quote"], [data-skin-part="prose"] blockquote { border-left: 8px solid color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); }
+[data-skin-part="code-block"] { border-left: 6px solid color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); }
+[data-skin-part="table"] { border-top: 4px double color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); border-bottom: 4px double color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); }
+[data-skin-part="table-head"] [data-skin-part="table-cell"] { color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); border-bottom: 2px solid color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); }
+[data-skin-part="list-item"] > a:hover { color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); }
+[data-skin-part="card"]:hover { border-color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); }
+[data-skin-part="stat"] { color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); }
+[data-skin-part="chip"]:hover { background-color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); color: color-mix(in srgb, var(--sk-noel-c) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent-fg)); }
+[data-skin-part="badge"] { border: 2px solid color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); background-color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); color: color-mix(in srgb, var(--sk-noel-c) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent-fg)); }
+[data-skin-part="panel"][data-kind="cta"] { background-color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); color: color-mix(in srgb, var(--sk-noel-c) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent-fg)); }
+[data-skin-part="panel"][data-kind="cta"] [data-skin-part="heading"], [data-skin-part="panel"][data-kind="cta"] [data-skin-part="prose"], [data-skin-part="panel"][data-kind="cta"] [data-skin-part="lead"] { color: color-mix(in srgb, var(--sk-noel-c) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent-fg)); }
+[data-skin-part="panel"][data-kind="cta"] [data-skin-part="button"] { border-color: color-mix(in srgb, var(--sk-noel-c) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent-fg)); color: color-mix(in srgb, var(--sk-noel-c) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent-fg)); }
+[data-skin-part="panel"][data-kind="cta"] [data-skin-part="button"]:hover { background-color: color-mix(in srgb, var(--sk-noel-c) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent-fg)); border-color: color-mix(in srgb, var(--sk-noel-c) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent-fg)); color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); }
+[data-skin-part="notice"] { border-left: 8px solid color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); }
+[data-skin-part="button"][data-btn="primary"] { background-color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); background-image: linear-gradient(180deg, color-mix(in srgb, #fff 16%, color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent))), color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)) 60%); border-color: color-mix(in srgb, #000 55%, color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent))); color: color-mix(in srgb, var(--sk-noel-c) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent-fg)); }
+[data-skin-part="button"][data-btn="primary"]:hover { background-color: color-mix(in srgb, #000 18%, color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent))); color: color-mix(in srgb, var(--sk-noel-c) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent-fg)); }
+[data-skin-part="input"]:focus, [data-skin-part="textarea"]:focus { border-color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); }
+[data-skin-part="pagination-link"]:hover { border-color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); }
+[data-skin-part="pagination-link"][aria-current] { background-color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); border-color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); color: color-mix(in srgb, var(--sk-noel-c) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent-fg)); }
+[data-skin-part="tab"][aria-selected="true"] { border-bottom: 4px solid color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); }
+[data-skin-region="backdrop"] { background-image: radial-gradient(ellipse at 50% 0, color-mix(in srgb, color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)) 18%, transparent), transparent 60%); }
+[data-skin-part="skip-link"]:focus { outline: 3px solid color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); }
+[data-skin-part="blog-cards.card-cta"] { background-color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); color: color-mix(in srgb, var(--sk-noel-c) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent-fg)); }
+[data-skin-region="shell"] { position: relative; }
+[data-skin-region="shell"]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  pointer-events: none;
+  opacity: 0.8;
+  background-image:
+    radial-gradient(circle, rgb(224 58 62 / var(--sk-cz-noel, 0)) 0.3rem, transparent 0.34rem),
+    radial-gradient(circle, rgb(246 207 87 / var(--sk-cz-noel, 0)) 0.3rem, transparent 0.34rem),
+    radial-gradient(circle, rgb(255 255 255 / var(--sk-cz-noel, 0)) 2.4px, transparent 3.2px),
+    radial-gradient(circle, rgb(255 255 255 / var(--sk-cz-noel, 0)) 1.6px, transparent 2.2px);
+  background-size: 3.2rem 14px, 3.2rem 14px, 211px 197px, 97px 113px;
+  background-position: 0.8rem 0, 2.4rem 0, 0 0, 40px 60px;
+  background-repeat: repeat-x, repeat-x, repeat, repeat;
+}
+@media print, (prefers-contrast: more) {
+  [data-skin-region="shell"]::after { display: none; }
+}
