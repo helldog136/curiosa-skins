@@ -551,12 +551,12 @@
    Lu comme --sk-cz-noel (1 allumé, 0 éteint) dans des color-mix() ou en transparence : éteint, chaque couleur redevient EXACTEMENT celle d'avant (y compris vos choix de couleur) et les décors sont transparents.
    Canneberge, sapin et or : valeurs fixes par mode (clair / sombre), lisibles (AA) et à distance de teinte de « danger » et « ok ». Allumé, la canneberge remplace l'accent et le sapin la marque.
    Les règles de couleur sont générées à partir de celles ci-dessus : mêmes sélecteurs, mêmes propriétés. Décor en dégradés CSS : aucune image, aucune licence à déclarer. */
-[data-skin-region="shell"] { --sk-noel-a: #8f1c5c; --sk-noel-b: #1a5f4d; --sk-noel-g: #e0a82e; --sk-noel-c: #fffaf2; --sk-noel-d: #fffaf2; }
+[data-skin-region="shell"] { --sk-noel-a: #8f1c5c; --sk-noel-b: #1a5f4d; --sk-noel-g: #d79a3c; --sk-noel-c: #fffaf2; --sk-noel-d: #fffaf2; }
 @media (prefers-color-scheme: dark) {
-  [data-skin-region="shell"] { --sk-noel-a: #ffb3c4; --sk-noel-b: #6fd6b8; --sk-noel-g: #f0c85a; --sk-noel-c: #2a1a10; --sk-noel-d: #2a1a10; }
+  [data-skin-region="shell"] { --sk-noel-a: #ffb3c4; --sk-noel-b: #6fd6b8; --sk-noel-g: #e2b157; --sk-noel-c: #2a1a10; --sk-noel-d: #2a1a10; }
 }
-[data-mode="light"] [data-skin-region="shell"] { --sk-noel-a: #8f1c5c; --sk-noel-b: #1a5f4d; --sk-noel-g: #e0a82e; --sk-noel-c: #fffaf2; --sk-noel-d: #fffaf2; }
-[data-mode="dark"] [data-skin-region="shell"] { --sk-noel-a: #ffb3c4; --sk-noel-b: #6fd6b8; --sk-noel-g: #f0c85a; --sk-noel-c: #2a1a10; --sk-noel-d: #2a1a10; }
+[data-mode="light"] [data-skin-region="shell"] { --sk-noel-a: #8f1c5c; --sk-noel-b: #1a5f4d; --sk-noel-g: #d79a3c; --sk-noel-c: #fffaf2; --sk-noel-d: #fffaf2; }
+[data-mode="dark"] [data-skin-region="shell"] { --sk-noel-a: #ffb3c4; --sk-noel-b: #6fd6b8; --sk-noel-g: #e2b157; --sk-noel-c: #2a1a10; --sk-noel-d: #2a1a10; }
 [data-skin-region="shell"]::before { background: linear-gradient(160deg, color-mix(in srgb, var(--sk-cz-line, var(--v-line)) 70%, color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--sk-cz-accent, var(--v-accent)))), var(--sk-cz-line, var(--v-line)) 60%); }
 [data-skin-part="brand"]::before { background: linear-gradient(145deg, color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--sk-cz-accent, var(--v-accent))), color-mix(in srgb, color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--sk-cz-accent, var(--v-accent))) 55%, var(--v-fg))); }
 [data-skin-part="brand"]:hover { color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--sk-cz-accent, var(--v-accent))); }
