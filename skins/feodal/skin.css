@@ -756,12 +756,12 @@
    Lu comme --sk-cz-noel (1 allumé, 0 éteint) dans des color-mix() ou en transparence : éteint, chaque couleur redevient EXACTEMENT celle d'avant et les décors sont transparents.
    Canneberge et sapin : valeurs fixes par mode (clair / sombre), lisibles (AA) et à distance de teinte de « danger » et « ok » ; la bannière devient cramoisie et le filet or.
    Les règles de couleur sont générées à partir de celles ci-dessus : mêmes sélecteurs, mêmes propriétés. Décor en dégradés CSS : aucune image, aucune licence à déclarer. */
-[data-skin-region="shell"] { --sk-noel-a: #8f1c5c; --sk-noel-b: #1a5f4d; --sk-noel-c: #fff9e8; --sk-noel-d: #fff9e8; }
+[data-skin-region="shell"], [data-skin-region="tray"], [data-skin-region="backdrop"], [data-skin-part="skip-link"] { --sk-noel-a: #8f1c5c; --sk-noel-b: #1a5f4d; --sk-noel-c: #fff9e8; --sk-noel-d: #fff9e8; }
 @media (prefers-color-scheme: dark) {
-  [data-skin-region="shell"] { --sk-noel-a: #ffb3c4; --sk-noel-b: #6fd6b8; --sk-noel-c: #1c1208; --sk-noel-d: #1c1208; }
+  [data-skin-region="shell"], [data-skin-region="tray"], [data-skin-region="backdrop"], [data-skin-part="skip-link"] { --sk-noel-a: #ffb3c4; --sk-noel-b: #6fd6b8; --sk-noel-c: #1c1208; --sk-noel-d: #1c1208; }
 }
-[data-mode="light"] [data-skin-region="shell"] { --sk-noel-a: #8f1c5c; --sk-noel-b: #1a5f4d; --sk-noel-c: #fff9e8; --sk-noel-d: #fff9e8; }
-[data-mode="dark"] [data-skin-region="shell"] { --sk-noel-a: #ffb3c4; --sk-noel-b: #6fd6b8; --sk-noel-c: #1c1208; --sk-noel-d: #1c1208; }
+[data-mode="light"] [data-skin-region="shell"], [data-mode="light"] [data-skin-region="tray"], [data-mode="light"] [data-skin-region="backdrop"], [data-mode="light"] [data-skin-part="skip-link"] { --sk-noel-a: #8f1c5c; --sk-noel-b: #1a5f4d; --sk-noel-c: #fff9e8; --sk-noel-d: #fff9e8; }
+[data-mode="dark"] [data-skin-region="shell"], [data-mode="dark"] [data-skin-region="tray"], [data-mode="dark"] [data-skin-region="backdrop"], [data-mode="dark"] [data-skin-part="skip-link"] { --sk-noel-a: #ffb3c4; --sk-noel-b: #6fd6b8; --sk-noel-c: #1c1208; --sk-noel-d: #1c1208; }
 [data-skin-region="shell"] { background-image: linear-gradient(180deg, color-mix(in srgb, color-mix(in srgb, var(--sk-noel-b) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent2)) 14%, transparent) 0, transparent 30rem),
     url(skin:images/pierre.svg); }
 [data-skin-region="header"] { background-color: color-mix(in srgb, color-mix(in srgb, #7a1a3a calc(var(--sk-cz-noel, 0) * 100%), var(--sk-cz-banner, #16235a)) 90%, var(--v-bg)); border-bottom: 4px solid color-mix(in srgb, #e9b949 calc(var(--sk-cz-noel, 0) * 100%), var(--sk-cz-trim, #c9962f)); }
