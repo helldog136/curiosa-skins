@@ -1,11 +1,5 @@
 # Journal des changements / Changelog
 
-## curiosa-overlay 1.0.1
-
-**Français.** Les cartes, bulles et panneaux de l'overlay Curiosa ont maintenant un fin cadre de 1 px à la couleur d'accent, à la place du bandeau coloré épais sur le côté ou en haut. Les largeurs, textes et positions ne changent pas ; aucune nouvelle image dans le skin hors les deux aperçus mis à jour.
-
-**English.** Cards, bubbles and panels of the Curiosa overlay now have a fine 1 px frame in the accent colour, instead of the thick coloured band on the side or top. Widths, texts and positions are unchanged; no new image in the skin apart from the two updated previews.
-
 ## financier 1.3.0
 
 **Français.** Correctif : le petit emblème ajouté à côté du logo du site est retiré ; le logo du site s'affiche seul ; l'image devenue inutile est retirée du skin. Aucun texte, lien ni bouton n'est ajouté, retiré ou déplacé ; aucune nouvelle image.
