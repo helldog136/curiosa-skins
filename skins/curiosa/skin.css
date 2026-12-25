@@ -660,5 +660,5 @@ hr[data-skin-part="divider"] {
 /* Grilles de cartes : chaque carte garde sa hauteur (plus de grands vides dans les cartes courtes). */
 [data-skin-part="list"][data-kind="cards"] { align-items: start; }
 /* Page introuvable : le lien de retour devient un bouton secondaire. */
-[data-skin-part="heading"][data-level="1"] + [data-skin-part="lead"] + [data-skin-part="link"]:last-child { justify-content: center; padding-inline: 1.25rem; border: 1.5px solid var(--v-fg); border-radius: var(--sk-radius-button); font-weight: var(--sk-weight-semibold); text-decoration: none; }
-[data-skin-part="heading"][data-level="1"] + [data-skin-part="lead"] + [data-skin-part="link"]:last-child:hover { background-color: var(--v-fg); color: var(--v-bg); }
+[data-skin-part="heading"][data-level="1"] + [data-skin-part="lead"] + [data-skin-part="link"] { justify-content: center; padding-inline: 1.25rem; border: 1.5px solid var(--v-fg); border-radius: var(--sk-radius-button); font-weight: var(--sk-weight-semibold); text-decoration: none; }
+[data-skin-part="heading"][data-level="1"] + [data-skin-part="lead"] + [data-skin-part="link"]:hover { background-color: var(--v-fg); color: var(--v-bg); }
