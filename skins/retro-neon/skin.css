@@ -343,3 +343,11 @@
   [data-skin-region="header"][data-header-layout="centered"] [data-skin-region="tools"] { align-self: stretch; justify-content: center; }
   [data-skin-region="header"][data-header-layout="centered"] [data-skin-part="lang-switcher"] { margin-left: 0; }
 }
+
+/* Ergonomie (audit hiérarchie) : mêmes textes, mêmes fonctions */
+/* Titres de cartes en casse normale : un titre long en capitales pixel se lit mal. */
+[data-skin-part="card"] [data-skin-part="heading"] { text-transform: none; letter-spacing: 0; line-height: 1.7; }
+/* Dates et mentions des cartes à 14 px. */
+[data-skin-part="card"] time { font-size: 0.875rem; }
+/* Grilles de cartes : chaque carte garde sa hauteur. */
+[data-skin-part="list"][data-kind="cards"] { align-items: start; }
