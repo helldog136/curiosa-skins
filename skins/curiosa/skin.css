@@ -644,3 +644,21 @@ hr[data-skin-part="divider"] {
 @media print, (prefers-contrast: more) {
   [data-skin-region="shell"]::after { display: none; }
 }
+
+/* ───── Ergonomie (audit hiérarchie) : même contenu, mêmes fonctions ───── */
+/* Petits écrans : la marque et le bouton Menu partagent la 1re rangée, la recherche prend toute la 2e, langue et apparence la 3e (4 rangées avant, 3 maintenant). */
+@media (max-width: 39.99rem) {
+  [data-skin-region="header"]:not([data-header-layout="centered"]):not([data-header-layout="minimal"]) { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.75rem; }
+  [data-skin-region="header"]:not([data-header-layout="centered"]):not([data-header-layout="minimal"]) [data-skin-part="brand"] { flex: 1 1 0; min-width: 0; }
+  [data-skin-region="header"]:not([data-header-layout="centered"]):not([data-header-layout="minimal"]) [data-skin-part="header-group"] { display: contents; }
+  [data-skin-region="header"]:not([data-header-layout="centered"]):not([data-header-layout="minimal"]) [data-skin-region="nav"] { flex: none; }
+  [data-skin-region="header"]:not([data-header-layout="centered"]):not([data-header-layout="minimal"]) [data-skin-region="tools"] { flex: 1 0 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.6rem; min-width: 0; }
+  [data-skin-region="header"]:not([data-header-layout="centered"]):not([data-header-layout="minimal"]) [data-skin-region="tools"] [data-skin-part="search"][data-variant="tool"] { flex: 1 1 100%; min-width: 0; }
+}
+/* Titre de page : les trois briques sous le titre, jamais à sa droite (le titre peut prendre toute la largeur). */
+[data-skin-part="heading"][data-level="1"] { display: block; }
+/* Grilles de cartes : chaque carte garde sa hauteur (plus de grands vides dans les cartes courtes). */
+[data-skin-part="list"][data-kind="cards"] { align-items: start; }
+/* Page introuvable : le lien de retour devient un bouton secondaire. */
+[data-skin-part="heading"][data-level="1"] + [data-skin-part="lead"] + [data-skin-part="link"]:last-child { justify-content: center; padding-inline: 1.25rem; border: 1.5px solid var(--v-fg); border-radius: var(--sk-radius-button); font-weight: var(--sk-weight-semibold); text-decoration: none; }
+[data-skin-part="heading"][data-level="1"] + [data-skin-part="lead"] + [data-skin-part="link"]:last-child:hover { background-color: var(--v-fg); color: var(--v-bg); }
