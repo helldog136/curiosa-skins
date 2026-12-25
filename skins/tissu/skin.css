@@ -851,6 +851,6 @@
 
 /* Ergonomie (audit hiérarchie) : mêmes textes, mêmes fonctions */
 /* Langue active : pastille pleine (plus seulement une couleur et un soulignement). */
-[data-skin-part="lang-switcher"] a[aria-current] { background-color: var(--v-accent); color: var(--v-accent-fg); text-decoration: none; }
+[data-skin-part="lang-switcher"] a[aria-current] { background-color: color-mix(in srgb, var(--sk-noel-a) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent)); color: color-mix(in srgb, var(--sk-noel-c) calc(var(--sk-cz-noel, 0) * 100%), var(--v-accent-fg)); text-decoration: none; }
 /* Grilles de cartes : chaque carte garde sa hauteur (plus de carte orpheline étirée). */
 [data-skin-part="list"][data-kind="cards"] { align-items: start; }
