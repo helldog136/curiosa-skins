@@ -848,3 +848,9 @@
 [data-skin-region="header"][data-header-layout="centered"] { display: flex; flex-direction: column; align-items: center; text-align: center; }
 [data-skin-region="header"][data-header-layout="centered"] [data-skin-region="nav"] [data-skin-part="nav-list"] { justify-content: center; }
 [data-skin-region="header"][data-header-layout="centered"] [data-skin-region="tools"] { align-self: stretch; justify-content: center; }
+
+/* Ergonomie (audit hiérarchie) : mêmes textes, mêmes fonctions */
+/* Langue active : pastille pleine (plus seulement une couleur et un soulignement). */
+[data-skin-part="lang-switcher"] a[aria-current] { background-color: var(--v-accent); color: var(--v-accent-fg); text-decoration: none; }
+/* Grilles de cartes : chaque carte garde sa hauteur (plus de carte orpheline étirée). */
+[data-skin-part="list"][data-kind="cards"] { align-items: start; }
