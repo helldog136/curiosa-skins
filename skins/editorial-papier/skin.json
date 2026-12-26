@@ -134,6 +134,14 @@
   "supports": {
     "reducedMotion": true
   },
+  "pageBackground": [
+    {
+      "type": "image",
+      "src": "skin:images/grain.png",
+      "fit": "tile",
+      "opacity": 2
+    }
+  ],
   "customize": {
     "version": 1,
     "groups": [
