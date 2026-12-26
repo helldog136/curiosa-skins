@@ -121,6 +121,59 @@
   "supports": {
     "reducedMotion": true
   },
+  "pageBackground": [
+    {
+      "type": "image",
+      "src": "skin:images/grille.svg",
+      "fit": "tile"
+    },
+    {
+      "type": "radial",
+      "x": 0,
+      "y": 100,
+      "w": 48,
+      "h": 36,
+      "stops": [
+        {
+          "color": "#ff3df0",
+          "at": 0,
+          "a": 14
+        },
+        {
+          "color": "#ff3df0",
+          "at": 70,
+          "a": 0
+        }
+      ]
+    },
+    {
+      "type": "radial",
+      "x": 100,
+      "y": 0,
+      "w": 48,
+      "h": 32,
+      "stops": [
+        {
+          "color": "#26e8ff",
+          "at": 0,
+          "a": 16
+        },
+        {
+          "color": "#26e8ff",
+          "at": 70,
+          "a": 0
+        }
+      ]
+    },
+    {
+      "type": "stripes",
+      "angle": 0,
+      "pitch": 3,
+      "thickness": 1,
+      "color": "#ffffff",
+      "a": 3
+    }
+  ],
   "customize": {
     "version": 1,
     "groups": [

@@ -263,6 +263,30 @@
   "supports": {
     "reducedMotion": true
   },
+  "pageBackground": [
+    {
+      "type": "image",
+      "src": "skin:images/pierre.svg",
+      "fit": "tile"
+    },
+    {
+      "type": "linear",
+      "angle": 180,
+      "height": 30,
+      "stops": [
+        {
+          "color": "accent2",
+          "at": 0,
+          "a": 14
+        },
+        {
+          "color": "accent2",
+          "at": 100,
+          "a": 0
+        }
+      ]
+    }
+  ],
   "customize": {
     "version": 1,
     "looks": [

@@ -120,6 +120,13 @@
   "supports": {
     "reducedMotion": true
   },
+  "pageBackground": [
+    {
+      "type": "image",
+      "src": "skin:images/points.svg",
+      "fit": "tile"
+    }
+  ],
   "customize": {
     "version": 1,
     "groups": [
