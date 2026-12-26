@@ -197,6 +197,30 @@
   "supports": {
     "reducedMotion": true
   },
+  "pageBackground": [
+    {
+      "type": "stripes",
+      "angle": 90,
+      "pitch": 40,
+      "thickness": 20,
+      "color": "line",
+      "a": 64
+    },
+    {
+      "type": "stripes",
+      "angle": 0,
+      "pitch": 40,
+      "thickness": 20,
+      "color": "line",
+      "a": 64
+    },
+    {
+      "type": "image",
+      "src": "skin:images/feutre.svg",
+      "fit": "tile",
+      "position": "top left"
+    }
+  ],
   "customize": {
     "version": 1,
     "groups": [
