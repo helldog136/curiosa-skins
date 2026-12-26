@@ -1,5 +1,17 @@
 # Journal des changements / Changelog
 
+## curiosa 1.2.1, retro-neon 1.4.1, tissu 1.4.1
+
+**Français.** Retouches d'ergonomie. Cartes alignées en haut quand un titre est long (aucune limite de lignes encore) ; retro-neon : titres de cartes plus lisibles et heure des cartes plus grande ; tissu : pastille de la langue active qui suit les couleurs du mode Noël ; curiosa : sur téléphone, l'en-tête passe de quatre à trois rangées (la recherche monte en rangée 2, la langue et l'apparence en rangée 3), le titre de page se place au-dessus de ses briques, et le lien de la page 404 devient un bouton secondaire. Aucun texte, lien ni bouton n'est ajouté ou retiré (curiosa : l'en-tête mobile est réorganisé) ; aucune nouvelle image.
+
+**English.** Ergonomics touch-ups. Cards align to the top when a title is long (no line limit yet); retro-neon: more readable card titles and a larger card time; tissu: an active-language pill that follows the Christmas mode colours; curiosa: on phones the header goes from four rows to three (search moves up to row 2, language and appearance to row 3), the page title sits above its blocks, and the 404 page link becomes a secondary button. No text, link or button is added or removed (curiosa: the mobile header is rearranged); no new image.
+
+## curiosa-overlay 1.0.1, feodal-overlay 1.0.1, verre-doux-overlay 1.0.1
+
+**Français.** Hiérarchie visuelle des overlays : curiosa-overlay garde un cadre fin au lieu d'une bande latérale ; feodal-overlay a un bandeau d'annonce clair, pour que le compteur reste le seul point focal ; verre-doux-overlay a des bords de cartes visibles sur fond clair et une piste de progression plus marquée. Aperçus du catalogue mis à jour. Aucun élément ni fonction retiré.
+
+**English.** Overlay visual hierarchy: curiosa-overlay keeps a thin frame instead of a side band; feodal-overlay has a light announcement ribbon so the counter stays the single focal point; verre-doux-overlay has card edges visible on light backgrounds and a stronger progress track. Catalogue previews updated. No element or function removed.
+
 ## financier 1.3.0
 
 **Français.** Correctif : le petit emblème ajouté à côté du logo du site est retiré ; le logo du site s'affiche seul ; l'image devenue inutile est retirée du skin. Aucun texte, lien ni bouton n'est ajouté, retiré ou déplacé ; aucune nouvelle image.
