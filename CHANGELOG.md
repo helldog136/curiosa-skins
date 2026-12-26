@@ -1,5 +1,17 @@
 # Journal des changements / Changelog
 
+## curiosa 1.2.1, retro-neon 1.4.1, tissu 1.4.1
+
+**Français.** Retouches d'ergonomie : cartes alignées en haut quand un titre est long (aucune limite de lignes encore), titres de cartes plus lisibles et heure des cartes plus grande (retro-neon), en-tête mobile sur trois rangées et lien de la page 404 en bouton secondaire (curiosa), pastille de la langue active qui suit les couleurs du mode Noël (tissu). Aucun texte, lien ni bouton n'est ajouté, retiré ou déplacé ; aucune nouvelle image.
+
+**English.** Ergonomics touch-ups: cards align to the top when a title is long (no line limit yet), more readable card titles and a larger card time (retro-neon), a three-row mobile header and the 404 page link as a secondary button (curiosa), an active-language pill that follows the Christmas mode colours (tissu). No text, link or button is added, removed or moved; no new image.
+
+## curiosa-overlay 1.0.1, feodal-overlay 1.0.1, verre-doux-overlay 1.0.1
+
+**Français.** Hiérarchie visuelle des overlays : curiosa-overlay garde un cadre fin au lieu d'une bande latérale ; feodal-overlay a un bandeau d'annonce clair, pour que le compteur reste le seul point focal ; verre-doux-overlay a des bords de cartes visibles sur fond clair et une piste de progression plus marquée. Aperçus du catalogue mis à jour. Aucun élément ni fonction retiré.
+
+**English.** Overlay visual hierarchy: curiosa-overlay keeps a thin frame instead of a side band; feodal-overlay has a light announcement ribbon so the counter stays the single focal point; verre-doux-overlay has card edges visible on light backgrounds and a stronger progress track. Catalogue previews updated. No element or function removed.
+
 ## financier 1.3.0
 
 **Français.** Correctif : le petit emblème ajouté à côté du logo du site est retiré ; le logo du site s'affiche seul ; l'image devenue inutile est retirée du skin. Aucun texte, lien ni bouton n'est ajouté, retiré ou déplacé ; aucune nouvelle image.
