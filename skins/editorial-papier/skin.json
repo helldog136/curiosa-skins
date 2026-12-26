@@ -139,6 +139,7 @@
       "type": "image",
       "src": "skin:images/grain.png",
       "fit": "tile",
+      "position": "top left",
       "opacity": 2
     }
   ],
