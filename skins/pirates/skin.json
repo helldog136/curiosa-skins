@@ -180,6 +180,41 @@
   "supports": {
     "reducedMotion": true
   },
+  "pageBackground": [
+    {
+      "type": "linear",
+      "angle": 180,
+      "stops": [
+        {
+          "color": "#00141a",
+          "at": 40,
+          "a": 0
+        },
+        {
+          "color": "#00141a",
+          "at": 100,
+          "a": 34
+        }
+      ]
+    },
+    {
+      "type": "linear",
+      "angle": 180,
+      "height": 26,
+      "stops": [
+        {
+          "color": "accent",
+          "at": 0,
+          "a": 38
+        },
+        {
+          "color": "accent",
+          "at": 100,
+          "a": 0
+        }
+      ]
+    }
+  ],
   "customize": {
     "version": 1,
     "groups": [
