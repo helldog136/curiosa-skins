@@ -267,7 +267,8 @@
     {
       "type": "image",
       "src": "skin:images/pierre.svg",
-      "fit": "tile"
+      "fit": "tile",
+      "position": "top left"
     },
     {
       "type": "linear",

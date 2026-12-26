@@ -125,7 +125,8 @@
     {
       "type": "image",
       "src": "skin:images/grille.svg",
-      "fit": "tile"
+      "fit": "tile",
+      "position": "top left"
     },
     {
       "type": "radial",

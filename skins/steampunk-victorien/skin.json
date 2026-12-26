@@ -210,7 +210,8 @@
     {
       "type": "image",
       "src": "skin:images/damas.svg",
-      "fit": "tile"
+      "fit": "tile",
+      "position": "top left"
     }
   ],
   "customize": {

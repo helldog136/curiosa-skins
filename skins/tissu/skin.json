@@ -207,7 +207,8 @@
     {
       "type": "image",
       "src": "skin:images/feutre.svg",
-      "fit": "tile"
+      "fit": "tile",
+      "position": "top left"
     }
   ],
   "customize": {

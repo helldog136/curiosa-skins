@@ -124,7 +124,8 @@
     {
       "type": "image",
       "src": "skin:images/points.svg",
-      "fit": "tile"
+      "fit": "tile",
+      "position": "top left"
     }
   ],
   "customize": {
