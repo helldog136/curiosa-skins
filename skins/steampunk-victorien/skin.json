@@ -181,6 +181,39 @@
   "supports": {
     "reducedMotion": true
   },
+  "pageBackground": [
+    {
+      "type": "linear",
+      "angle": 180,
+      "height": 22,
+      "stops": [
+        {
+          "color": "#000000",
+          "at": 0,
+          "a": 22
+        },
+        {
+          "color": "#000000",
+          "at": 100,
+          "a": 0
+        }
+      ]
+    },
+    {
+      "type": "stripes",
+      "angle": 90,
+      "pitch": 88,
+      "thickness": 1,
+      "color": "#000000",
+      "a": 28
+    },
+    {
+      "type": "image",
+      "src": "skin:images/damas.svg",
+      "fit": "tile",
+      "position": "top left"
+    }
+  ],
   "customize": {
     "version": 1,
     "groups": [
