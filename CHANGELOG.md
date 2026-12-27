@@ -1,5 +1,11 @@
 # Journal des changements / Changelog
 
+## financier 1.4.0, pirates 1.5.0, verre-doux 1.4.0, feodal 1.6.0, nef-de-braise 1.5.0, retro-neon 1.5.0, steampunk-victorien 1.5.0, tissu 1.5.0, brutaliste-clair 1.5.0, editorial-papier 1.4.0
+
+**Français.** Nouveau : chaque skin déclare, en données (clé `pageBackground`), le fond qu'il peint déjà sur la page (dégradés, motifs en tuiles, lignes), pour que les modules (par exemple la carte de visite) puissent le reproduire. Aucun changement d'apparence : les feuilles de style ne bougent pas (tissu : seule la taille de l'image de feutre est précisée, 160 px comme dans la feuille). Ces versions demandent le cœur 0.68.0 ou plus ; sur un cœur plus ancien, la version précédente reste proposée. curiosa et globe-trotter ne changent pas (fond uni, rien à décrire). Le papier d'editorial-papier est décrit par approximation (pas de mode de fusion dans le format).
+
+**English.** New: each skin declares, as data (`pageBackground` key), the background it already paints on the page (gradients, tiled patterns, lines), so modules (for example the business card) can reproduce it. No visual change: the style sheets are untouched (tissu: only the felt image gets an explicit 160 px size, as in the style sheet). These versions need core 0.68.0 or later; on an older core the previous version stays on offer. curiosa and globe-trotter are unchanged (flat colour, nothing to describe). Editorial paper's grain is described by approximation (the format has no blend mode).
+
 ## curiosa 1.2.1, retro-neon 1.4.1, tissu 1.4.1
 
 **Français.** Retouches d'ergonomie. Cartes alignées en haut quand un titre est long (aucune limite de lignes encore) ; retro-neon : titres de cartes plus lisibles et heure des cartes plus grande ; tissu : pastille de la langue active qui suit les couleurs du mode Noël ; curiosa : sur téléphone, l'en-tête passe de quatre à trois rangées (la recherche monte en rangée 2, la langue et l'apparence en rangée 3), le titre de page se place au-dessus de ses briques, et le lien de la page 404 devient un bouton secondaire. Aucun texte, lien ni bouton n'est ajouté ou retiré (curiosa : l'en-tête mobile est réorganisé) ; aucune nouvelle image.
