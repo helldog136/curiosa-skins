@@ -131,6 +131,74 @@
   "supports": {
     "reducedMotion": true
   },
+  "pageBackground": [
+    {
+      "type": "linear",
+      "angle": 180,
+      "stops": [
+        {
+          "color": "surface"
+        },
+        {
+          "color": "surface"
+        }
+      ]
+    },
+    {
+      "type": "linear",
+      "angle": 180,
+      "height": 38,
+      "stops": [
+        {
+          "color": "accent2",
+          "at": 0,
+          "a": 3
+        },
+        {
+          "color": "surface",
+          "at": 100
+        }
+      ]
+    },
+    {
+      "type": "radial",
+      "x": 50,
+      "y": 24,
+      "w": 47,
+      "h": 26,
+      "stops": [
+        {
+          "color": "accent2",
+          "at": 0,
+          "a": 20
+        },
+        {
+          "color": "accent2",
+          "at": 72,
+          "a": 0
+        }
+      ]
+    },
+    {
+      "type": "radial",
+      "x": 50,
+      "y": 17,
+      "w": 36,
+      "h": 9,
+      "stops": [
+        {
+          "color": "accent2",
+          "at": 0,
+          "a": 30
+        },
+        {
+          "color": "accent2",
+          "at": 100,
+          "a": 0
+        }
+      ]
+    }
+  ],
   "customize": {
     "version": 1,
     "looks": [
