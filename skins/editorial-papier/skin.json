@@ -9,8 +9,8 @@
     "fr": "Une page de magazine : papier et encre, serif élégant, filets fins, colonne de lecture étroite. Clair, avec un mode sombre « encre ».",
     "en": "A magazine page: paper and ink, elegant serif, hairline rules, a narrow reading column. Light, with a dark \"ink\" mode."
   },
-  "version": "1.3.0",
-  "minCore": "0.44.0",
+  "version": "1.4.0",
+  "minCore": "0.68.0",
   "author": {
     "name": "Équipe Curiosa"
   },

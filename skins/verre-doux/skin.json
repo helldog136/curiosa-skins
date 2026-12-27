@@ -9,8 +9,8 @@
     "fr": "Une appli moderne : surfaces de verre floues, dégradés pastel, formes très arrondies. Deux modes, clair et sombre.",
     "en": "A modern app look: frosted glass surfaces, pastel gradients, very round shapes. Light and dark modes."
   },
-  "version": "1.3.0",
-  "minCore": "0.44.0",
+  "version": "1.4.0",
+  "minCore": "0.68.0",
   "author": {
     "name": "Équipe Curiosa"
   },
